@@ -17,12 +17,12 @@
             --card-bg: #ffffff;
             --text-main: #102a43;
             --text-muted: #486581;
+            --info-bg: #e0f2fe;
+            --info-text: #075985;
+            --info-dot: #0284c7;
             --success-bg: #e3f9e5;
             --success-text: #1f7a33;
             --success-dot: #28a745;
-            --danger-bg: #ffe3e3;
-            --danger-text: #a61b1b;
-            --danger-dot: #dc3545;
             --warning-bg: #fff3c4;
             --warning-text: #8d2b0b;
             --warning-dot: #f0b429;
@@ -53,7 +53,6 @@
             padding: 2.5rem 2rem;
             text-align: center;
             box-shadow: 0 20px 40px -15px rgba(16, 42, 67, 0.12), 0 0 1px rgba(16, 42, 67, 0.1);
-            transition: transform 0.3s ease;
         }
 
         .logo-wrapper {
@@ -102,6 +101,11 @@
             transition: all 0.3s ease;
         }
 
+        .status-ready {
+            background-color: var(--info-bg);
+            color: var(--info-text);
+        }
+
         .status-checking {
             background-color: var(--warning-bg);
             color: var(--warning-text);
@@ -112,16 +116,15 @@
             color: var(--success-text);
         }
 
-        .status-offline {
-            background-color: var(--danger-bg);
-            color: var(--danger-text);
-        }
-
         .dot {
             width: 9px;
             height: 9px;
             border-radius: 50%;
             display: inline-block;
+        }
+
+        .status-ready .dot {
+            background-color: var(--info-dot);
         }
 
         .status-checking .dot {
@@ -131,10 +134,6 @@
 
         .status-online .dot {
             background-color: var(--success-dot);
-        }
-
-        .status-offline .dot {
-            background-color: var(--danger-dot);
         }
 
         @keyframes pulse {
@@ -147,7 +146,15 @@
             line-height: 1.6;
             color: var(--text-muted);
             margin-bottom: 1.75rem;
-            min-height: 44px;
+            min-height: 48px;
+        }
+
+        .url-info {
+            display: block;
+            margin-top: 0.4rem;
+            font-size: 0.78rem;
+            color: #627d98;
+            word-break: break-all;
         }
 
         .btn-group {
@@ -218,21 +225,22 @@
         <h1>e-Rapor Kurikulum Merdeka</h1>
         <p class="subtitle">SMA Negeri 1 Cidahu &bull; Kab. Kuningan</p>
 
-        <div id="statusBadge" class="status-badge status-checking">
+        <div id="statusBadge" class="status-badge status-ready">
             <span class="dot"></span>
-            <span id="statusText">Memeriksa status server...</span>
+            <span id="statusText">Portal Pengalihan Siap</span>
         </div>
 
         <p id="messageBox" class="message-box">
-            Menghubungkan ke server aplikasi e-Rapor. Mohon tunggu sebentar...
+            Klik tombol di bawah untuk menuju aplikasi e-Rapor SMAN 1 Cidahu. Jika halaman tidak terbuka, server mungkin sedang dalam pemeliharaan.
+            <span class="url-info">Tujuan: http://31.56.195.149:8239/</span>
         </p>
 
         <div class="btn-group">
             <a id="directBtn" href="http://31.56.195.149:8239/" class="btn btn-primary">
                 Buka Aplikasi e-Rapor
             </a>
-            <button id="retryBtn" onclick="checkServerStatus()" class="btn btn-secondary">
-                Cek Ulang Koneksi Server
+            <button id="checkBtn" onclick="manualCheck()" class="btn btn-secondary">
+                Cek Koneksi Server
             </button>
         </div>
 
@@ -243,107 +251,68 @@
 
     <script>
         const TARGET_URL = "http://31.56.195.149:8239/";
-        const TEST_IMAGE_URLS = [
-            "http://31.56.195.149:8239/assets/images/favicon-32x32.png"
-        ];
-        const TIMEOUT_MS = 8000; // Batas waktu tunggu pengecekan (8 detik)
+        const FAVICON_URL = "http://31.56.195.149:8239/assets/images/favicon-32x32.png";
+        const TIMEOUT_MS = 6000;
 
         const statusBadge = document.getElementById("statusBadge");
         const statusText = document.getElementById("statusText");
         const messageBox = document.getElementById("messageBox");
-        const retryBtn = document.getElementById("retryBtn");
+        const checkBtn = document.getElementById("checkBtn");
 
         document.getElementById("year").textContent = new Date().getFullYear();
 
-        let redirectTimer = null;
-
-        function pingImage(url, timeoutMs) {
+        function testImageConnection(url, timeoutMs) {
             return new Promise((resolve, reject) => {
                 const img = new Image();
-                let isDone = false;
+                let selesai = false;
 
                 const timer = setTimeout(() => {
-                    if (!isDone) {
-                        isDone = true;
+                    if (!selesai) {
+                        selesai = true;
                         img.src = "";
                         reject(new Error("Timeout"));
                     }
                 }, timeoutMs);
 
                 img.onload = () => {
-                    if (!isDone) {
-                        isDone = true;
+                    if (!selesai) {
+                        selesai = true;
                         clearTimeout(timer);
                         resolve(true);
                     }
                 };
 
                 img.onerror = () => {
-                    if (!isDone) {
-                        isDone = true;
+                    if (!selesai) {
+                        selesai = true;
                         clearTimeout(timer);
-                        reject(new Error("Image load error"));
+                        reject(new Error("Error"));
                     }
                 };
 
-                const separator = url.includes("?") ? "&" : "?";
-                img.src = `${url}${separator}_t=${Date.now()}`;
+                img.src = `${url}?_t=${Date.now()}`;
             });
         }
 
-        async function checkServerStatus() {
-            clearInterval(redirectTimer);
-            retryBtn.disabled = true;
+        async function manualCheck() {
+            checkBtn.disabled = true;
             statusBadge.className = "status-badge status-checking";
-            statusText.textContent = "Memeriksa status server...";
-            messageBox.textContent = "Menghubungkan ke server aplikasi e-Rapor. Mohon tunggu sebentar...";
+            statusText.textContent = "Memeriksa koneksi...";
+            messageBox.innerHTML = `Sedang menguji koneksi ke server e-Rapor...<span class="url-info">Tujuan: ${TARGET_URL}</span>`;
 
-            let isOnline = false;
-
-            for (const url of TEST_IMAGE_URLS) {
-                try {
-                    await pingImage(url, TIMEOUT_MS);
-                    isOnline = true;
-                    break;
-                } catch (e) {
-                    // Lanjut ke URL berikutnya jika ada
-                }
-            }
-
-            retryBtn.disabled = false;
-
-            if (isOnline) {
-                handleServerOnline();
-            } else {
-                handleServerOffline();
+            try {
+                await testImageConnection(FAVICON_URL, TIMEOUT_MS);
+                statusBadge.className = "status-badge status-online";
+                statusText.textContent = "Server Terhubung";
+                messageBox.innerHTML = `Koneksi ke server terdeteksi aktif. Silakan klik <strong>Buka Aplikasi e-Rapor</strong> untuk masuk.<span class="url-info">Tujuan: ${TARGET_URL}</span>`;
+            } catch (err) {
+                statusBadge.className = "status-badge status-ready";
+                statusText.textContent = "Akses Langsung Tersedia";
+                messageBox.innerHTML = `Pengecekan otomatis tidak dapat memastikan status (karena akses HTTPS atau jaringan server). Coba klik <strong>Buka Aplikasi e-Rapor</strong> secara langsung.<span class="url-info">Tujuan: ${TARGET_URL}</span>`;
+            } finally {
+                checkBtn.disabled = false;
             }
         }
-
-        function handleServerOnline() {
-            statusBadge.className = "status-badge status-online";
-            statusText.textContent = "Server Online (Aktif)";
-
-            let countdown = 3;
-            messageBox.innerHTML = `Server aktif! Anda akan dialihkan otomatis dalam <strong>${countdown}</strong> detik...`;
-
-            redirectTimer = setInterval(() => {
-                countdown--;
-                if (countdown > 0) {
-                    messageBox.innerHTML = `Server aktif! Anda akan dialihkan otomatis dalam <strong>${countdown}</strong> detik...`;
-                } else {
-                    clearInterval(redirectTimer);
-                    window.location.href = TARGET_URL;
-                }
-            }, 1000);
-        }
-
-        function handleServerOffline() {
-            statusBadge.className = "status-badge status-offline";
-            statusText.textContent = "Server Sedang Off / Tidak Aktif";
-            messageBox.innerHTML = `Server tidak merespons pengecekan otomatis (bisa karena server sedang <strong>offline</strong> atau diblokir HTTPS browser). Jika server aktif, silakan klik tombol <strong>Buka Aplikasi e-Rapor</strong> di bawah.`;
-        }
-
-        window.addEventListener("DOMContentLoaded", checkServerStatus);
     </script>
 </body>
 </html>
