@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Rapor SMAN 1 Cidahu</title>
+    <link rel="icon" type="image/png" href="https://sman1cidahu.sch.id/sarpras/img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-light: #1e6cb0;
+            --bg-gradient-start: #f0f4f8;
+            --bg-gradient-end: #d9e2ec;
+            --card-bg: #ffffff;
+            --text-main: #102a43;
+            --text-muted: #486581;
+            --success-bg: #e3f9e5;
+            --success-text: #1f7a33;
+            --success-dot: #28a745;
+            --danger-bg: #ffe3e3;
+            --danger-text: #a61b1b;
+            --danger-dot: #dc3545;
+            --warning-bg: #fff3c4;
+            --warning-text: #8d2b0b;
+            --warning-dot: #f0b429;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            max-width: 440px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 20px 40px -15px rgba(16, 42, 67, 0.12), 0 0 1px rgba(16, 42, 67, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .logo-wrapper {
+            width: 88px;
+            height: 88px;
+            margin: 0 auto 1.25rem;
+            background: #f8fafc;
+            border-radius: 50%;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo-wrapper img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 0.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 1.75rem;
+            font-weight: 500;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.55rem 1.1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+            transition: all 0.3s ease;
+        }
+
+        .status-checking {
+            background-color: var(--warning-bg);
+            color: var(--warning-text);
+        }
+
+        .status-online {
+            background-color: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .status-offline {
+            background-color: var(--danger-bg);
+            color: var(--danger-text);
+        }
+
+        .dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .status-checking .dot {
+            background-color: var(--warning-dot);
+            animation: pulse 1.2s infinite;
+        }
+
+        .status-online .dot {
+            background-color: var(--success-dot);
+        }
+
+        .status-offline .dot {
+            background-color: var(--danger-dot);
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.85); }
+        }
+
+        .message-box {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--text-muted);
+            margin-bottom: 1.75rem;
+            min-height: 44px;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 0.85rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(15, 76, 129, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background-color: #f0f4f8;
+            color: var(--text-main);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e2e8f0;
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid #f0f4f8;
+            font-size: 0.78rem;
+            color: #829ab1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo-wrapper">
+            <img src="https://sman1cidahu.sch.id/sarpras/img/logo.png" alt="Logo SMAN 1 Cidahu">
+        </div>
+
+        <h1>e-Rapor Kurikulum Merdeka</h1>
+        <p class="subtitle">SMA Negeri 1 Cidahu &bull; Kab. Kuningan</p>
+
+        <div id="statusBadge" class="status-badge status-checking">
+            <span class="dot"></span>
+            <span id="statusText">Memeriksa status server...</span>
+        </div>
+
+        <p id="messageBox" class="message-box">
+            Menghubungkan ke server aplikasi e-Rapor. Mohon tunggu sebentar...
+        </p>
+
+        <div class="btn-group">
+            <a id="directBtn" href="http://31.56.195.149:8239/" class="btn btn-primary">
+                Buka Aplikasi e-Rapor
+            </a>
+            <button id="retryBtn" onclick="checkServerStatus()" class="btn btn-secondary">
+                Cek Ulang Koneksi Server
+            </button>
+        </div>
+
+        <div class="footer">
+            &copy; <span id="year"></span> SMA Negeri 1 Cidahu
+        </div>
+    </div>
+
+    <script>
+        const TARGET_URL = "http://31.56.195.149:8239/";
+        const TIMEOUT_MS = 6000; // Batas waktu tunggu pengecekan (6 detik)
+
+        const statusBadge = document.getElementById("statusBadge");
+        const statusText = document.getElementById("statusText");
+        const messageBox = document.getElementById("messageBox");
+        const directBtn = document.getElementById("directBtn");
+        const retryBtn = document.getElementById("retryBtn");
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        let redirectTimer = null;
+
+        async function checkServerStatus() {
+            // Reset UI ke mode pengecekan
+            clearInterval(redirectTimer);
+            retryBtn.disabled = true;
+            statusBadge.className = "status-badge status-checking";
+            statusText.textContent = "Memeriksa status server...";
+            messageBox.textContent = "Menghubungkan ke server aplikasi e-Rapor. Mohon tunggu sebentar...";
+
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), TIMEOUT_MS);
+
+            try {
+                // Menggunakan mode 'no-cors' agar browser tidak memblokir request lintas protokol/IP
+                // Jika server aktif (merespons TCP/HTTP), promise fetch akan resolve meskipun opaque
+                await fetch(TARGET_URL, {
+                    mode: "no-cors",
+                    cache: "no-store",
+                    signal: controller.signal
+                });
+
+                clearTimeout(timeoutId);
+                handleServerOnline();
+            } catch (error) {
+                clearTimeout(timeoutId);
+                handleServerOffline();
+            } finally {
+                retryBtn.disabled = false;
+            }
+        }
+
+        function handleServerOnline() {
+            statusBadge.className = "status-badge status-online";
+            statusText.textContent = "Server Online (Aktif)";
+
+            let countdown = 3;
+            messageBox.innerHTML = `Server aktif! Anda akan dialihkan otomatis dalam <strong>${countdown}</strong> detik...`;
+
+            redirectTimer = setInterval(() => {
+                countdown--;
+                if (countdown > 0) {
+                    messageBox.innerHTML = `Server aktif! Anda akan dialihkan otomatis dalam <strong>${countdown}</strong> detik...`;
+                } else {
+                    clearInterval(redirectTimer);
+                    window.location.href = TARGET_URL;
+                }
+            }, 1000);
+        }
+
+        function handleServerOffline() {
+            statusBadge.className = "status-badge status-offline";
+            statusText.textContent = "Server Sedang Off / Tidak Aktif";
+            messageBox.innerHTML = `Maaf, server aplikasi e-Rapor saat ini sedang <strong>tidak aktif (offline)</strong> atau dalam pemeliharaan. Silakan coba beberapa saat lagi atau hubungi operator sekolah.`;
+        }
+
+        // Jalankan pengecekan otomatis saat halaman dimuat
+        window.addEventListener("DOMContentLoaded", checkServerStatus);
+    </script>
+</body>
+</html>
