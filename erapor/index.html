@@ -243,45 +243,79 @@
 
     <script>
         const TARGET_URL = "http://31.56.195.149:8239/";
-        const TIMEOUT_MS = 6000; // Batas waktu tunggu pengecekan (6 detik)
+        const TEST_IMAGE_URLS = [
+            "http://31.56.195.149:8239/assets/images/favicon-32x32.png"
+        ];
+        const TIMEOUT_MS = 8000; // Batas waktu tunggu pengecekan (8 detik)
 
         const statusBadge = document.getElementById("statusBadge");
         const statusText = document.getElementById("statusText");
         const messageBox = document.getElementById("messageBox");
-        const directBtn = document.getElementById("directBtn");
         const retryBtn = document.getElementById("retryBtn");
 
         document.getElementById("year").textContent = new Date().getFullYear();
 
         let redirectTimer = null;
 
+        function pingImage(url, timeoutMs) {
+            return new Promise((resolve, reject) => {
+                const img = new Image();
+                let isDone = false;
+
+                const timer = setTimeout(() => {
+                    if (!isDone) {
+                        isDone = true;
+                        img.src = "";
+                        reject(new Error("Timeout"));
+                    }
+                }, timeoutMs);
+
+                img.onload = () => {
+                    if (!isDone) {
+                        isDone = true;
+                        clearTimeout(timer);
+                        resolve(true);
+                    }
+                };
+
+                img.onerror = () => {
+                    if (!isDone) {
+                        isDone = true;
+                        clearTimeout(timer);
+                        reject(new Error("Image load error"));
+                    }
+                };
+
+                const separator = url.includes("?") ? "&" : "?";
+                img.src = `${url}${separator}_t=${Date.now()}`;
+            });
+        }
+
         async function checkServerStatus() {
-            // Reset UI ke mode pengecekan
             clearInterval(redirectTimer);
             retryBtn.disabled = true;
             statusBadge.className = "status-badge status-checking";
             statusText.textContent = "Memeriksa status server...";
             messageBox.textContent = "Menghubungkan ke server aplikasi e-Rapor. Mohon tunggu sebentar...";
 
-            const controller = new AbortController();
-            const timeoutId = setTimeout(() => controller.abort(), TIMEOUT_MS);
+            let isOnline = false;
 
-            try {
-                // Menggunakan mode 'no-cors' agar browser tidak memblokir request lintas protokol/IP
-                // Jika server aktif (merespons TCP/HTTP), promise fetch akan resolve meskipun opaque
-                await fetch(TARGET_URL, {
-                    mode: "no-cors",
-                    cache: "no-store",
-                    signal: controller.signal
-                });
+            for (const url of TEST_IMAGE_URLS) {
+                try {
+                    await pingImage(url, TIMEOUT_MS);
+                    isOnline = true;
+                    break;
+                } catch (e) {
+                    // Lanjut ke URL berikutnya jika ada
+                }
+            }
 
-                clearTimeout(timeoutId);
+            retryBtn.disabled = false;
+
+            if (isOnline) {
                 handleServerOnline();
-            } catch (error) {
-                clearTimeout(timeoutId);
+            } else {
                 handleServerOffline();
-            } finally {
-                retryBtn.disabled = false;
             }
         }
 
@@ -306,10 +340,9 @@
         function handleServerOffline() {
             statusBadge.className = "status-badge status-offline";
             statusText.textContent = "Server Sedang Off / Tidak Aktif";
-            messageBox.innerHTML = `Maaf, server aplikasi e-Rapor saat ini sedang <strong>tidak aktif (offline)</strong> atau dalam pemeliharaan. Silakan coba beberapa saat lagi atau hubungi operator sekolah.`;
+            messageBox.innerHTML = `Server tidak merespons pengecekan otomatis (bisa karena server sedang <strong>offline</strong> atau diblokir HTTPS browser). Jika server aktif, silakan klik tombol <strong>Buka Aplikasi e-Rapor</strong> di bawah.`;
         }
 
-        // Jalankan pengecekan otomatis saat halaman dimuat
         window.addEventListener("DOMContentLoaded", checkServerStatus);
     </script>
 </body>
