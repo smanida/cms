@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Aplikasi KBM &bull; SMAN 1 Cidahu</title>
+    <link rel="icon" type="image/png" href="https://sman1cidahu.sch.id/sarpras/img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-light: #1e6cb0;
+            --accent: #0284c7;
+            --bg-gradient-start: #f0f4f8;
+            --bg-gradient-end: #d9e2ec;
+            --card-bg: #ffffff;
+            --text-main: #102a43;
+            --text-muted: #486581;
+            --border-color: #e2e8f0;
+            --icon-bg: #f0f7ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 2.5rem 1.25rem;
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 2rem 1.75rem;
+            text-align: center;
+            box-shadow: 0 16px 35px -15px rgba(16, 42, 67, 0.1), 0 0 1px rgba(16, 42, 67, 0.08);
+            margin-bottom: 1.75rem;
+        }
+
+        .logo-wrapper {
+            width: 78px;
+            height: 78px;
+            margin: 0 auto 1rem;
+            background: #f8fafc;
+            border-radius: 50%;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo-wrapper img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: -0.02em;
+            margin-bottom: 0.3rem;
+        }
+
+        .header p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.25rem;
+        }
+
+        .app-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 1.6rem 1.4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 12px 28px -14px rgba(16, 42, 67, 0.1), 0 0 1px rgba(16, 42, 67, 0.08);
+            border: 1px solid rgba(226, 232, 240, 0.7);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+
+        .app-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 36px -14px rgba(15, 76, 129, 0.16);
+            border-color: #cbd5e1;
+        }
+
+        .card-top {
+            margin-bottom: 1.25rem;
+        }
+
+        .icon-box {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: var(--icon-bg);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .app-card h2 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 0.4rem;
+        }
+
+        .app-card p {
+            font-size: 0.86rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            width: 100%;
+            padding: 0.78rem 1rem;
+            border-radius: 11px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            background-color: var(--primary);
+            color: #ffffff;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-light);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #627d98;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 1.25rem 1rem;
+            }
+            .header {
+                padding: 1.6rem 1.25rem;
+            }
+            .header h1 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo-wrapper">
+                <img src="https://sman1cidahu.sch.id/sarpras/img/logo.png" alt="Logo SMAN 1 Cidahu">
+            </div>
+            <h1>Portal Aplikasi Pendukung KBM</h1>
+            <p>SMA Negeri 1 Cidahu &bull; Kab. Kuningan</p>
+        </header>
+
+        <main class="grid" id="appGrid"></main>
+
+        <footer class="footer">
+            &copy; <span id="year"></span> SMA Negeri 1 Cidahu
+        </footer>
+    </div>
+
+    <script>
+        // Ganti nilai "url" di bawah ini sesuai alamat masing-masing aplikasi
+        const APPS = [
+            {
+                badge: "KBM",
+                title: "Aplikasi KBM",
+                desc: "Akses layanan kegiatan belajar mengajar, presensi, dan administrasi pembelajaran.",
+                url: "#"
+            },
+            {
+                badge: "SAR",
+                title: "Pengaduan Sarpras",
+                desc: "Laporkan kondisi fasilitas kelas, ruang praktik, atau sarana prasarana sekolah.",
+                url: "https://sman1cidahu.sch.id/sarpras/"
+            },
+            {
+                badge: "QR",
+                title: "Generator QR Code",
+                desc: "Buat kode QR secara cepat untuk tautan materi, absensi, atau informasi KBM.",
+                url: "#"
+            },
+            {
+                badge: "PDF+",
+                title: "PDF Joiner",
+                desc: "Gabungkan beberapa file dokumen PDF menjadi satu berkas dengan praktis.",
+                url: "#"
+            },
+            {
+                badge: "CMP",
+                title: "Compress PDF",
+                desc: "Perkecil ukuran file PDF agar lebih ringan saat diunggah atau dibagikan.",
+                url: "#"
+            },
+            {
+                badge: "IMG",
+                title: "Image to PDF",
+                desc: "Ubah dan susun gambar atau hasil foto catatan menjadi dokumen PDF.",
+                url: "#"
+            }
+        ];
+
+        const grid = document.getElementById("appGrid");
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        APPS.forEach((app) => {
+            const card = document.createElement("article");
+            card.className = "app-card";
+            card.innerHTML = `
+                <div class="card-top">
+                    <div class="icon-box">${app.badge}</div>
+                    <h2>${app.title}</h2>
+                    <p>${app.desc}</p>
+                </div>
+                <a href="${app.url}" class="btn">Buka ${app.title}</a>
+            `;
+            grid.appendChild(card);
+        });
+    </script>
+</body>
+</html>
