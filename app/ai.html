@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Perangkat Ajar - Portal Aplikasi KBM SMAN 1 Cidahu</title>
-        <!-- FAVICON RESMI SEKOLAH -->
-    <link rel="icon" type="image/png" href="https://res.cloudinary.com/dq4snx0ml/image/upload/v1762918483/logosma_ppjhiz.png">
+    
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +28,7 @@
     </script>
 
     <style>
-        /* ==================== PORTAL HEADER STYLING (SMAN 1 CIDAHU) ==================== */
+        /* ==================== HEADER PORTAL SEKOLAH (SMAN 1 CIDAHU) ==================== */
         .top-header {
             position: sticky;
             top: 0;
@@ -41,7 +40,7 @@
         }
 
         .header-inner {
-            max-width: 1440px;
+            max-width: 1460px;
             margin: 0 auto;
             display: flex;
             justify-content: space-between;
@@ -175,45 +174,20 @@
         }
 
         @media (max-width: 768px) {
-            .header-inner {
-                padding: 10px 14px;
-            }
-            .brand-left {
-                gap: 10px;
-            }
-            .brand-logo {
-                width: 38px;
-                height: 38px;
-            }
-            .brand-title {
-                font-size: 0.92rem;
-            }
-            .brand-sub {
-                font-size: 0.72rem;
-            }
-            .btn-util span, .btn-back span {
-                display: none;
-            }
-            .btn-util, .btn-back {
-                padding: 8px 10px;
-            }
+            .header-inner { padding: 10px 14px; }
+            .brand-left { gap: 10px; }
+            .brand-logo { width: 38px; height: 38px; }
+            .brand-title { font-size: 0.92rem; }
+            .brand-sub { font-size: 0.72rem; }
+            .btn-util span, .btn-back span { display: none; }
+            .btn-util, .btn-back { padding: 8px 10px; }
         }
 
         /* ==================== CUSTOM SCROLLBAR ==================== */
-        ::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
-        }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
         /* ==================== KERTAS DOKUMEN A4 ==================== */
         .a4-paper {
@@ -227,18 +201,15 @@
             border: 1px solid #e2e8f0;
             border-radius: 12px;
             color: #1e293b;
-            line-height: 1.65;
+            line-height: 1.62;
             font-size: 10.5pt;
         }
 
         @media (max-width: 640px) {
-            .a4-paper {
-                padding: 1.15rem;
-                min-height: auto;
-            }
+            .a4-paper { padding: 1.15rem; min-height: auto; }
         }
 
-        /* Kop Resmi Sekolah pada Dokumen */
+        /* Kop Surat Resmi Sekolah */
         .kop-sekolah {
             display: flex;
             align-items: center;
@@ -324,26 +295,11 @@
             margin-bottom: 4px;
         }
 
-        .a4-paper p {
-            margin-bottom: 8px;
-        }
-
-        .a4-paper ul, .a4-paper ol {
-            margin-left: 20px;
-            margin-bottom: 10px;
-        }
-
-        .a4-paper ul {
-            list-style-type: disc;
-        }
-
-        .a4-paper ol {
-            list-style-type: decimal;
-        }
-
-        .a4-paper li {
-            margin-bottom: 4px;
-        }
+        .a4-paper p { margin-bottom: 8px; }
+        .a4-paper ul, .a4-paper ol { margin-left: 20px; margin-bottom: 10px; }
+        .a4-paper ul { list-style-type: disc; }
+        .a4-paper ol { list-style-type: decimal; }
+        .a4-paper li { margin-bottom: 4px; }
 
         .a4-paper table {
             width: 100%;
@@ -382,31 +338,11 @@
 
         /* Print Media Query */
         @media print {
-            body {
-                background: white !important;
-                margin: 0 !important;
-                padding: 0 !important;
-            }
-            .no-print {
-                display: none !important;
-            }
-            #main-layout {
-                display: block !important;
-                padding: 0 !important;
-                margin: 0 !important;
-                max-width: 100% !important;
-            }
-            #workspace-area {
-                width: 100% !important;
-                max-width: 100% !important;
-                padding: 0 !important;
-                margin: 0 !important;
-            }
-            #paper-wrapper {
-                background: transparent !important;
-                border: none !important;
-                padding: 0 !important;
-            }
+            body { background: white !important; margin: 0 !important; padding: 0 !important; }
+            .no-print { display: none !important; }
+            #main-layout { display: block !important; padding: 0 !important; margin: 0 !important; max-width: 100% !important; }
+            #workspace-area { width: 100% !important; max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+            #paper-wrapper { background: transparent !important; border: none !important; padding: 0 !important; }
             .a4-paper {
                 box-shadow: none !important;
                 border: none !important;
@@ -416,21 +352,9 @@
                 width: 100% !important;
                 max-width: 100% !important;
             }
-            [contenteditable="true"] {
-                outline: none !important;
-                background-color: white !important;
-            }
-            h2, tr, .slide-card, .signature-block {
-                break-inside: avoid;
-                page-break-inside: avoid;
-            }
-            .doc-divider {
-                page-break-before: always;
-                break-before: page;
-                border: none;
-                margin: 0;
-                padding: 0;
-            }
+            [contenteditable="true"] { outline: none !important; background-color: white !important; }
+            h2, tr, .slide-card, .signature-block { break-inside: avoid; page-break-inside: avoid; }
+            .doc-divider { page-break-before: always; break-before: page; border: none; margin: 0; padding: 0; }
         }
     </style>
 </head>
@@ -461,8 +385,8 @@
                     <span>Riwayat (<b id="historyCount">0</b>)</span>
                 </button>
                 <button type="button" id="btnApiModal" class="btn-util" title="Pengaturan Gemini AI">
-                    <i class="ph ph-sparkle text-base"></i>
-                    <span id="modeBadgeText">Mode Cerdas Lokal</span>
+                    <i class="ph ph-cpu text-base"></i>
+                    <span id="modeBadgeText">Mesin Cerdas Lokal</span>
                 </button>
                 <a href="./index.html" class="btn-back">
                     <i class="ph ph-arrow-left text-base"></i>
@@ -473,7 +397,7 @@
     </header>
 
     <!-- ==================== MAIN WORKSPACE (2 KOLOM) ==================== -->
-    <main id="main-layout" class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+    <main id="main-layout" class="flex-1 max-w-[1460px] w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         
         <!-- ==================== SIDEBAR KONFIGURASI GURU (KIRI) ==================== -->
         <aside class="no-print lg:col-span-4 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
@@ -484,56 +408,56 @@
                 </div>
                 <button type="button" onclick="fillSampleData()" class="inline-flex items-center gap-1 text-xs font-semibold text-indigo-300 hover:text-white bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-lg transition">
                     <i class="ph ph-magic-wand"></i>
-                    <span>Isi Contoh</span>
+                    <span>Contoh Mapel</span>
                 </button>
             </div>
 
             <form id="configForm" class="p-5 space-y-4" onsubmit="event.preventDefault(); generatePerangkat();">
                 
-                <!-- Identitas Sekolah & Pejabat -->
+                <!-- 1. Identitas Sekolah & Pengesahan -->
                 <div class="space-y-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
                     <div class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-1.5">
                         <i class="ph ph-buildings text-indigo-600 text-sm"></i>
-                        <span>Identitas Sekolah & Pejabat</span>
+                        <span>Identitas Sekolah & Pengesahan</span>
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Satuan Pendidikan</label>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Sekolah</label>
                         <input type="text" id="inpSekolah" value="SMA Negeri 1 Cidahu" required
-                            class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                            class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <div>
                             <label class="block text-xs font-semibold text-slate-700 mb-1">Kepala Sekolah</label>
                             <input type="text" id="inpKepsek" value="Encun Sunardi, S.Pd." required
-                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                         </div>
                         <div>
                             <label class="block text-xs font-semibold text-slate-700 mb-1">NIP Kepala Sekolah</label>
-                            <input type="text" id="inpNipKepsek" value="197909212009021001"
-                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                            <input type="text" id="inpNipKepsek" value="NIP. 197909212009021001"
+                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                         </div>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <div>
                             <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Guru Penyusun</label>
                             <input type="text" id="inpGuru" value="Guru Mata Pelajaran, S.Pd." required placeholder="Nama & Gelar"
-                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                         </div>
                         <div>
                             <label class="block text-xs font-semibold text-slate-700 mb-1">NIP Guru</label>
-                            <input type="text" id="inpNip" value="-" placeholder="NIP / NUPTK"
-                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                            <input type="text" id="inpNip" value="-" placeholder="NIP. 19..."
+                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                         </div>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <div>
-                            <label class="block text-xs font-semibold text-slate-700 mb-1">Tahun Pelajaran</label>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Tahun Ajaran</label>
                             <input type="text" id="inpTahun" value="2026/2027"
-                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                         </div>
                         <div>
                             <label class="block text-xs font-semibold text-slate-700 mb-1">Semester</label>
-                            <select id="inpSemester" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                            <select id="inpSemester" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                                 <option value="Ganjil" selected>Ganjil</option>
                                 <option value="Genap">Genap</option>
                             </select>
@@ -541,36 +465,68 @@
                     </div>
                 </div>
 
-                <!-- Spesifikasi Pembelajaran -->
+                <!-- 2. Parameter Pembelajaran -->
                 <div class="space-y-3">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <div>
-                            <label class="block text-xs font-semibold text-slate-700 mb-1">Fase & Kelas</label>
-                            <select id="inpFase" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
-                                <option value="Fase E - Kelas X" selected>Fase E - Kelas X</option>
-                                <option value="Fase F - Kelas XI">Fase F - Kelas XI</option>
-                                <option value="Fase F - Kelas XII">Fase F - Kelas XII</option>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Fase / Kelas</label>
+                            <select id="inpFase" onchange="updateRumpunBadge()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
+                                <option value="Fase E (Kelas X)" selected>Fase E (Kelas X)</option>
+                                <option value="Fase F (Kelas XI)">Fase F (Kelas XI)</option>
+                                <option value="Fase F (Kelas XII)">Fase F (Kelas XII)</option>
                             </select>
                         </div>
                         <div>
                             <label class="block text-xs font-semibold text-slate-700 mb-1">Alokasi Waktu</label>
-                            <select id="inpWaktu" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
-                                <option value="2 JP (2 x 45 Menit)" selected>2 JP (2 x 45 Menit)</option>
-                                <option value="3 JP (3 x 45 Menit)">3 JP (3 x 45 Menit)</option>
-                                <option value="4 JP (4 x 45 Menit)">4 JP (4 x 45 Menit)</option>
-                            </select>
+                            <input type="text" id="inpWaktu" value="2 x 45 Menit (1 Pertemuan)"
+                                class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                         </div>
                     </div>
 
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Mata Pelajaran</label>
-                        <input type="text" id="inpMapel" value="Informatika" required placeholder="Contoh: Informatika, Matematika, Biologi..."
-                            class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        <div class="flex items-center justify-between mb-1">
+                            <label class="block text-xs font-semibold text-slate-700">Mata Pelajaran SMA</label>
+                            <span id="rumpunBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200">Rumpun Eksakta & STEM</span>
+                        </div>
+                        <select id="inpMapel" onchange="updateRumpunBadge()" class="w-full px-3 py-2 text-sm font-medium rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
+                            <optgroup label="Rumpun Eksakta & STEM">
+                                <option value="Fisika" selected>Fisika</option>
+                                <option value="Matematika">Matematika</option>
+                                <option value="Matematika Tingkat Lanjut">Matematika Tingkat Lanjut</option>
+                                <option value="Kimia">Kimia</option>
+                                <option value="Biologi">Biologi</option>
+                                <option value="Informatika">Informatika</option>
+                            </optgroup>
+                            <optgroup label="Rumpun Sosial & Humaniora">
+                                <option value="Sejarah">Sejarah</option>
+                                <option value="Ekonomi">Ekonomi</option>
+                                <option value="Sosiologi">Sosiologi</option>
+                                <option value="Geografi">Geografi</option>
+                                <option value="Pendidikan Pancasila / PPKn">Pendidikan Pancasila / PPKn</option>
+                            </optgroup>
+                            <optgroup label="Rumpun Bahasa, Seni & Umum">
+                                <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+                                <option value="Bahasa Inggris">Bahasa Inggris</option>
+                                <option value="Bahasa Sunda">Bahasa Sunda</option>
+                                <option value="Seni Budaya">Seni Budaya</option>
+                                <option value="Prakarya & Kewirausahaan">Prakarya & Kewirausahaan</option>
+                                <option value="PJOK">PJOK</option>
+                                <option value="PAI & Budi Pekerti">PAI & Budi Pekerti</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Materi Pokok & Sub-Materi <span class="text-rose-500">*</span></label>
+                        <input type="text" id="inpTopik" value="Hukum Newton (Hukum I, Hukum II, Hukum III, dan Gaya Gesek)" required
+                            placeholder="Contoh: Hukum Newton (Hukum I, Hukum II, Hukum III, dan Gaya Gesek)"
+                            class="w-full px-3 py-2 text-sm font-medium text-slate-900 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 outline-none transition">
+                        <p class="text-[11px] text-slate-500 mt-1">Tips: Pisahkan sub-materi dengan tanda kurung, koma, atau kata "dan" agar slide & soal tersebar otomatis.</p>
                     </div>
 
                     <div>
                         <label class="block text-xs font-semibold text-slate-700 mb-1">Model Pembelajaran</label>
-                        <select id="inpModel" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        <select id="inpModel" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-indigo-500 outline-none transition">
                             <option value="Problem Based Learning (PBL)" selected>Problem Based Learning (PBL)</option>
                             <option value="Project Based Learning (PjBL)">Project Based Learning (PjBL)</option>
                             <option value="Discovery Learning">Discovery Learning</option>
@@ -579,7 +535,18 @@
                         </select>
                     </div>
 
-                    <!-- Profil Pelajar Pancasila -->
+                    <!-- OPSI CENTANG KONTEKS LOKAL KUNINGAN / CIREMAI -->
+                    <div class="bg-emerald-50/80 border border-emerald-200 rounded-xl p-3">
+                        <label class="flex items-start gap-2.5 cursor-pointer">
+                            <input type="checkbox" id="chkKonteksLokal" checked class="mt-0.5 rounded text-emerald-600 focus:ring-emerald-500 w-4 h-4">
+                            <div>
+                                <span class="block text-xs font-bold text-emerald-950">Sertakan Konteks Lokal Kuningan / Kaki Gunung Ciremai</span>
+                                <span class="block text-[11px] text-emerald-800/90 leading-snug mt-0.5">Sisipkan studi kasus ekosistem Ciremai, UMKM Kuningan, &amp; lingkungan SMAN 1 Cidahu ke pemantik, LKPD, dan soal HOTS.</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <!-- Dimensi Profil Pelajar Pancasila -->
                     <div>
                         <label class="block text-xs font-semibold text-slate-700 mb-1.5">Dimensi Profil Pelajar Pancasila</label>
                         <div class="grid grid-cols-2 gap-1.5 bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-xs">
@@ -610,26 +577,11 @@
                         </div>
                     </div>
 
-                    <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Materi Pokok / Topik Pembelajaran <span class="text-rose-500">*</span></label>
-                        <input type="text" id="inpTopik" value="Berpikir Komputasional dan Algoritma Pemrograman Dasar" required placeholder="Masukkan topik materi pokok..."
-                            class="w-full px-3 py-2 text-sm font-medium text-slate-900 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
-                    </div>
-
-                    <div>
-                        <div class="flex items-center justify-between mb-1">
-                            <label class="block text-xs font-semibold text-slate-700">Tujuan / Capaian Pembelajaran</label>
-                            <span class="text-[11px] text-slate-400">Otomatis jika kosong</span>
-                        </div>
-                        <textarea id="inpTp" rows="2" placeholder="Tuliskan CP/TP spesifik atau biarkan kosong untuk dirumuskan otomatis..."
-                            class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition"></textarea>
-                    </div>
-
                     <!-- Konfigurasi Jumlah Soal -->
                     <div class="bg-indigo-50/70 p-3 rounded-xl border border-indigo-100">
                         <div class="text-xs font-bold text-indigo-900 mb-2 flex items-center gap-1.5">
                             <i class="ph ph-exam text-indigo-600 text-sm"></i>
-                            <span>Pengaturan Jumlah Soal Evaluasi</span>
+                            <span>Pengaturan Jumlah Soal (C2 – C5)</span>
                         </div>
                         <div class="grid grid-cols-2 gap-2.5">
                             <div>
@@ -645,9 +597,8 @@
                                 <label class="block text-[11px] font-semibold text-slate-600 mb-1">Soal Uraian (HOTS)</label>
                                 <select id="inpJmlUraian" class="w-full px-2.5 py-1.5 text-xs rounded-lg border border-slate-300 bg-white">
                                     <option value="2">2 Soal Uraian</option>
-                                    <option value="3">3 Soal Uraian</option>
-                                    <option value="5" selected>5 Soal Uraian</option>
-                                    <option value="10">10 Soal Uraian</option>
+                                    <option value="3" selected>3 Soal Uraian</option>
+                                    <option value="5">5 Soal Uraian</option>
                                 </select>
                             </div>
                         </div>
@@ -669,25 +620,25 @@
             
             <!-- Navigasi 5 Tab Dokumen -->
             <div class="no-print bg-white p-1.5 rounded-2xl border border-slate-200 shadow-sm grid grid-cols-2 sm:grid-cols-5 gap-1.5">
-                <button type="button" onclick="switchTab('modul')" id="tab-modul" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition bg-indigo-600 text-white shadow-sm">
+                <button type="button" onclick="switchTab('modul')" id="tab-modul" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition bg-indigo-600 text-white shadow-sm">
                     <i class="ph ph-book-open-text text-base"></i>
-                    <span>Modul Ajar / RPP</span>
+                    <span>1. Modul Ajar / RPP</span>
                 </button>
-                <button type="button" onclick="switchTab('lkpd')" id="tab-lkpd" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100">
+                <button type="button" onclick="switchTab('lkpd')" id="tab-lkpd" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100">
                     <i class="ph ph-student text-base"></i>
-                    <span>LKPD Siswa</span>
+                    <span>2. LKPD Siswa</span>
                 </button>
-                <button type="button" onclick="switchTab('media')" id="tab-media" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100">
+                <button type="button" onclick="switchTab('media')" id="tab-media" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100">
                     <i class="ph ph-presentation-chart text-base"></i>
-                    <span>Media Ajar</span>
+                    <span>3. Media Ajar</span>
                 </button>
-                <button type="button" onclick="switchTab('soal')" id="tab-soal" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100">
+                <button type="button" onclick="switchTab('soal')" id="tab-soal" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100">
                     <i class="ph ph-list-checks text-base"></i>
-                    <span>Soal & Kisi-Kisi</span>
+                    <span>4. Kisi-Kisi &amp; Soal</span>
                 </button>
-                <button type="button" onclick="switchTab('semua')" id="tab-semua" class="tab-btn col-span-2 sm:col-span-1 flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100 border border-emerald-200/70">
+                <button type="button" onclick="switchTab('semua')" id="tab-semua" class="tab-btn col-span-2 sm:col-span-1 flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100 border border-emerald-200/70">
                     <i class="ph ph-stack text-base"></i>
-                    <span>Semua Paket</span>
+                    <span>5. Semua Paket</span>
                 </button>
             </div>
 
@@ -696,7 +647,7 @@
                 <div class="flex items-center gap-2">
                     <button type="button" onclick="toggleEditMode()" id="btnEditMode" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition">
                         <i class="ph ph-pencil-simple-line text-base"></i>
-                        <span id="editBtnLabel">Edit Langsung</span>
+                        <span id="editBtnLabel">Mode Edit Langsung</span>
                     </button>
 
                     <button type="button" onclick="saveToHistory()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">
@@ -723,12 +674,21 @@
                 </div>
             </div>
 
+            <!-- Info Sub-Materi Terdeteksi -->
+            <div id="subMateriBanner" class="no-print bg-white px-4 py-2.5 rounded-xl border border-slate-200 flex flex-wrap items-center gap-2 text-xs">
+                <span class="font-bold text-slate-700 flex items-center gap-1">
+                    <i class="ph ph-git-branch text-indigo-600 text-sm"></i>
+                    Sub-Materi Terdeteksi:
+                </span>
+                <div id="subMateriChips" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
             <!-- Loading Banner AI -->
             <div id="loadingBanner" class="no-print hidden bg-indigo-600 text-white px-5 py-3.5 rounded-2xl shadow-md flex items-center gap-3">
                 <i class="ph ph-spinner-gap animate-spin text-2xl"></i>
                 <div>
                     <p class="text-sm font-bold" id="loadingTitle">Menyusun Perangkat Ajar dengan Gemini AI...</p>
-                    <p class="text-xs text-indigo-100" id="loadingSub">Menghubungkan ke Gemini 3.5 Flash Lite untuk menyusun Modul, LKPD, Media & Soal HOTS...</p>
+                    <p class="text-xs text-indigo-100" id="loadingSub">Menghubungkan ke gemini-3.5-flash-lite untuk menyusun Modul, LKPD, Media & Soal HOTS...</p>
                 </div>
             </div>
 
@@ -744,9 +704,9 @@
 
     <!-- ==================== FOOTER ==================== -->
     <footer class="no-print bg-white border-t border-slate-200 py-4 mt-8">
-        <div class="max-w-[1440px] mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <div class="max-w-[1460px] mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
             <p><strong>Generator Perangkat Ajar</strong> &bull; Bagian dari <strong>Portal Aplikasi KBM SMAN 1 Cidahu</strong></p>
-            <p>Mendukung Kurikulum Merdeka &bull; Kepala Sekolah: Encun Sunardi, S.Pd.</p>
+            <p>Rule-Based Pedagogical Engine &bull; Kepala Sekolah: Encun Sunardi, S.Pd.</p>
         </div>
     </footer>
 
@@ -756,7 +716,7 @@
             <div class="bg-slate-900 px-6 py-4 text-white flex items-center justify-between">
                 <div class="flex items-center gap-2">
                     <i class="ph ph-sparkle text-indigo-400 text-xl"></i>
-                    <h3 class="font-bold text-base">Pengaturan Gemini AI & Mode Cerdas</h3>
+                    <h3 class="font-bold text-base">Pengaturan Gemini AI (Opsional)</h3>
                 </div>
                 <button type="button" onclick="closeModal('apiModal')" class="text-slate-400 hover:text-white">
                     <i class="ph ph-x text-xl"></i>
@@ -765,9 +725,9 @@
 
             <div class="p-6 space-y-4">
                 <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5 text-xs text-emerald-900 space-y-1.5">
-                    <p class="font-bold">✨ Dukungan Mode Ganda (100% Tanpa Gagal):</p>
-                    <p>• <strong>Mode Cerdas Lokal (Tanpa API Key):</strong> Bekerja penuh 100% langsung di browser menggunakan template pedagogis Kurikulum Merdeka SMAN 1 Cidahu.</p>
-                    <p>• <strong>Mode Gemini AI (Opsional):</strong> Menggunakan model terbaru <code>gemini-3.5-flash-lite</code> (dengan fallback otomatis ke <code>gemini-3.5-flash</code>) untuk menyusun konten mendalam sesuai topik spesifik.</p>
+                    <p class="font-bold">⚡ Arsitektur Hybrid 2-Lapis:</p>
+                    <p>• <strong>Mesin Cerdas Lokal (Default — Tanpa API Key):</strong> Menggunakan <em>Smart Sub-Materi Parser</em>, Bank CP Kurikulum Merdeka Fase E/F, Adaptasi Rumpun Mapel, Soal Bertingkat C2–C5, dan Konteks Lokal Kuningan/Ciremai.</p>
+                    <p>• <strong>Mode Gemini AI (Opsional):</strong> Menggunakan model <code>gemini-3.5-flash-lite</code> (dengan fallback otomatis ke <code>gemini-3.5-flash</code>). Jika kuota habis/offline, otomatis kembali ke Mesin Cerdas Lokal.</p>
                 </div>
 
                 <div>
@@ -829,7 +789,7 @@
         </div>
     </div>
 
-    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <!-- ==================== JAVASCRIPT PEDAGOGICAL ENGINE ==================== -->
     <script>
         const LOGO_URL = 'https://res.cloudinary.com/dq4snx0ml/image/upload/v1762918483/logosma_ppjhiz.png';
         let currentTab = 'modul'; // 'modul' | 'lkpd' | 'media' | 'soal' | 'semua'
@@ -843,6 +803,118 @@
             soal: ''
         };
 
+        // ==================== BANK CAPAIAN PEMBELAJARAN (CP) RESMI KURIKULUM MERDEKA ====================
+        const BANK_CP_KURMER = {
+            'Fisika': {
+                rumpun: 'eksakta',
+                elemen: 'Pemahaman Fisika & Keterampilan Proses',
+                cpE: 'Peserta didik mampu mendeskripsikan gejala alam dalam cakupan keterampilan proses dalam pengukuran, perubahan iklim dan pemanasan global, pencemaran lingkungan, energi alternatif, serta pemanfaatannya dalam kehidupan sehari-hari.',
+                cpF: 'Peserta didik mampu menerapkan konsep dan prinsip vektor, kinematika dan dinamika gerak, fluida, gejala gelombang bunyi dan cahaya, kalor dan termodinamika, serta kelistrikan dan kemagnetan dalam menyelesaikan masalah teknologi dan kehidupan.'
+            },
+            'Matematika': {
+                rumpun: 'eksakta',
+                elemen: 'Bilangan, Aljabar dan Fungsi, Geometri, Analisis Data & Peluang',
+                cpE: 'Peserta didik dapat menggeneralisasi sifat-sifat bilangan berpangkat, menerapkan barisan dan deret, menyelesaikan sistem persamaan/pertidaksamaan linear, serta memodelkan fungsi kuadrat dan trigonometri.',
+                cpF: 'Peserta didik dapat memodelkan pinjaman dan investasi, menerapkan komposisi fungsi dan invers, menganalisis lingkaran dan transformasi geometri, serta mengevaluasi data bivariat dan peluang kejadian majemuk.'
+            },
+            'Matematika Tingkat Lanjut': {
+                rumpun: 'eksakta',
+                elemen: 'Aljabar, Matriks, Polinomial, Vektor, dan Kalkulus',
+                cpE: 'Peserta didik membangun fondasi penalaran aljabar abstrak, pemodelan vektor bidang, dan fungsi transenden untuk kesiapan studi sains dan rekayasa.',
+                cpF: 'Peserta didik dapat melakukan operasi aljabar pada polinomial dan matriks, memodelkan transformasi linear, serta menerapkan konsep limit, turunan, dan integral fungsi aljabar dalam pemecahan masalah optimasi.'
+            },
+            'Kimia': {
+                rumpun: 'eksakta',
+                elemen: 'Pemahaman Kimia & Keterampilan Proses',
+                cpE: 'Peserta didik mampu mengamati, menyelidiki, dan menjelaskan fenomena kimia hijau, struktur atom, sistem periodik unsur, ikatan kimia, serta hukum-hukum dasar kimia dalam kehidupan sehari-hari.',
+                cpF: 'Peserta didik mampu menerapkan konsep stoikiometri, termokimia, laju reaksi, kesetimbangan kimia, asam-basa, elektrokimia, dan senyawa karbon dalam merancang percobaan ilmiah yang aman dan berkelanjutan.'
+            },
+            'Biologi': {
+                rumpun: 'eksakta',
+                elemen: 'Pemahaman Biologi & Keterampilan Proses',
+                cpE: 'Peserta didik memiliki kemampuan menciptakan solusi atas permasalahan berdasarkan isu lokal, nasional, atau global terkait pemahaman keanekaragaman makhluk hidup, virus, ekosistem, dan perubahan lingkungan.',
+                cpF: 'Peserta didik mampu menganalisis struktur dan fungsi sel, bioproses pada sistem organ manusia, metabolisme, pewarisan sifat, evolusi, serta inovasi bioteknologi modern.'
+            },
+            'Informatika': {
+                rumpun: 'eksakta',
+                elemen: 'Berpikir Komputasional (BK), Algoritma Pemrograman (AP), & Analisis Data',
+                cpE: 'Peserta didik mampu memahami validitas sumber data, menerapkan strategi algoritmik standar pada kehidupan sehari-hari maupun implementasinya dalam sistem komputer, serta memahami dampak sosial informatika.',
+                cpF: 'Peserta didik mampu menganalisis beberapa strategi algoritmik secara kritis dalam menghasilkan banyak alternatif solusi untuk satu persoalan dengan memberikan justifikasi efisiensi.'
+            },
+            'Sejarah': {
+                rumpun: 'sosial',
+                elemen: 'Pemahaman Konsep Sejarah & Keterampilan Proses Sejarah',
+                cpE: 'Peserta didik mampu memahami konsep dasar ilmu sejarah, jalur rempah, asal-usul nenek moyang, serta kerajaan-kerajaan Nusantara melalui penelitian sejarah kritis berbasis sumber lokal dan nasional.',
+                cpF: 'Peserta didik mampu menganalisis keterkaitan peristiwa sejarah kolonialisme, pergerakan kebangsaan, proklamasi kemerdekaan, hingga dinamika reformasi Indonesia serta merefleksikannya untuk masa kini.'
+            },
+            'Ekonomi': {
+                rumpun: 'sosial',
+                elemen: 'Pemahaman Konsep Ekonomi & Keterampilan Proses',
+                cpE: 'Peserta didik mampu memahami kelangkaan sebagai inti dari masalah ilmu ekonomi, skala prioritas, literasi keuangan, mekanisme pasar, serta peran lembaga jasa keuangan dalam perekonomian.',
+                cpF: 'Peserta didik mampu menganalisis pendapatan nasional, pertumbuhan dan pembangunan ekonomi, ketenagakerjaan, inflasi, kebijakan moneter dan fiskal, serta akuntansi perusahaan.'
+            },
+            'Sosiologi': {
+                rumpun: 'sosial',
+                elemen: 'Pemahaman Konsep Sosiologi & Keterampilan Proses',
+                cpE: 'Peserta didik mampu memahami fungsi sosiologi sebagai ilmu yang secara kritis mengkaji masyarakat, identitas diri, tindakan sosial, hubungan sosial, serta gejala sosial di lingkungan sekitar.',
+                cpF: 'Peserta didik mampu menganalisis kelompok sosial, kesetaraan, konflik sosial, integrasi sosial, serta perubahan sosial di tengah arus globalisasi dan era digital.'
+            },
+            'Geografi': {
+                rumpun: 'sosial',
+                elemen: 'Pemahaman Konsep Geografi & Keterampilan Proses',
+                cpE: 'Peserta didik mampu memahami konsep dasar ilmu geografi, peta/penginderaan jauh/SIG, penelitian geografi, serta fenomena geosfer (litosfer, atmosfer, hidrosfer) dan mitigasi bencana.',
+                cpF: 'Peserta didik mampu menganalisis posisi strategis Indonesia, keragaman hayati, dinamika kependudukan, pengembangan wilayah, tata ruang, dan kerja sama antarnegara.'
+            },
+            'Pendidikan Pancasila / PPKn': {
+                rumpun: 'sosial',
+                elemen: 'Pancasila, UUD NRI Tahun 1945, Bhinneka Tunggal Ika, dan NKRI',
+                cpE: 'Peserta didik mampu menganalisis cara pandang para pendiri negara tentang rumusan Pancasila, hak dan kewajiban warga negara berdasarkan UUD NRI 1945, serta praktik gotong royong dalam kebinekaan.',
+                cpF: 'Peserta didik mampu mengevaluasi peluang dan tantangan penerapan nilai-nilai Pancasila dalam kehidupan global, sistem hukum dan peradilan, demokrasi konstitusional, serta keutuhan wilayah NKRI.'
+            },
+            'Bahasa Indonesia': {
+                rumpun: 'bahasa',
+                elemen: 'Menyimak, Membaca dan Memirsa, Berbicara dan Mempresentasikan, Menulis',
+                cpE: 'Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, akademis, dan dunia kerja melalui berbagai teks laporan hasil observasi, anekdot, hikayat, dan negosiasi.',
+                cpF: 'Peserta didik mampu mengevaluasi, mengkreasi, dan mempresentasikan gagasan logis dan kritis dalam teks argumentasi, berita, karya ilmiah, editorial, dan teks sastra.'
+            },
+            'Bahasa Inggris': {
+                rumpun: 'bahasa',
+                elemen: 'Listening-Speaking, Reading-Viewing, Writing-Presenting',
+                cpE: 'Peserta didik menggunakan bahasa Inggris untuk berkomunikasi dengan guru, teman sebaya, dan orang lain dalam berbagai macam situasi dan tujuan melalui teks deskriptif, recount, dan naratif.',
+                cpF: 'Peserta didik menggunakan bahasa Inggris untuk menyampaikan opini, mempertahankan argumen, dan menyajikan gagasan kritis dalam teks eksposisi analitis, hortatori, dan diskusi.'
+            },
+            'Bahasa Sunda': {
+                rumpun: 'bahasa',
+                elemen: 'Ngaregepkeun, Maca jeung Miarsa, Nyarita jeung Midangkeun, Nulis',
+                cpE: 'Peserta didik mampu memahami, mengapresiasi, dan mengkreasi teks berbahasa Sunda (biantara, paguneman, babad, aksara Sunda) sesuai kaidah tatakrama basa jeung budaya Sunda.',
+                cpF: 'Peserta didik mampu menelaah dan memproduksi karya sastra maupun nonsastra Sunda (wawancara, warta, carpon, bahasan budaya) secara kritis, santun, dan kreatif.'
+            },
+            'Seni Budaya': {
+                rumpun: 'bahasa',
+                elemen: 'Mengalami, Merefleksikan, Berpikir dan Bekerja Artistik, Menciptakan, Berdampak',
+                cpE: 'Peserta didik mampu mengamati, mengenal, merekam, dan menuangkan pengalaman dan pengamatannya terhadap lingkungan, perasaan, atau topik tertentu ke dalam karya seni.',
+                cpF: 'Peserta didik mampu mengevaluasi, mengembangkan gagasan artistik, dan menciptakan karya seni yang berdampak positif bagi diri sendiri dan lingkungan sosial budaya.'
+            },
+            'Prakarya & Kewirausahaan': {
+                rumpun: 'bahasa',
+                elemen: 'Observasi dan Eksplorasi, Desain/Perencanaan, Produksi, Refleksi dan Evaluasi',
+                cpE: 'Peserta didik mampu mengeksplorasi peluang usaha, merancang produk/jasa berbasis potensi sumber daya lokal, menghitung titik impas (BEP), dan menyusun strategi pemasaran.',
+                cpF: 'Peserta didik mampu mengembangkan inovasi produk bernilai tambah, mengelola produksi berbasis teknologi tepat guna, serta mengevaluasi kelayakan usaha secara berkelanjutan.'
+            },
+            'PJOK': {
+                rumpun: 'bahasa',
+                elemen: 'Keterampilan Gerak, Pengetahuan Gerak, Pemanfaatan Gerak, Pengembangan Karakter',
+                cpE: 'Peserta didik dapat menunjukkan kemampuan berbagai aktivitas jasmani dan olahraga sebagai hasil evaluasi pengetahuan yang benar, mengevaluasi dan mempraktikkan latihan pengembangan kebugaran jasmani.',
+                cpF: 'Peserta didik mampu merancang, menerapkan, dan mengevaluasi strategi gerak dalam permainan olahraga serta pola perilaku hidup sehat secara mandiri dan sportif.'
+            },
+            'PAI & Budi Pekerti': {
+                rumpun: 'bahasa',
+                elemen: 'Al-Qur\'an dan Hadis, Akidah, Akhlak, Fikih, Sejarah Peradaban Islam',
+                cpE: 'Peserta didik mampu menganalisis ayat Al-Qur\'an dan Hadis tentang kompetisi dalam kebaikan, hakikat mencintai Allah Swt., menghindari akhlak mazmumah, serta prinsip muamalah.',
+                cpF: 'Peserta didik mampu mengevaluasi pesan-pesan Al-Qur\'an tentang berpikir kritis dan toleransi, mengimplementasikan nilai moderasi beragama, serta meneladani peradaban Islam.'
+            }
+        };
+
         // ==================== INIT ====================
         document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('btnApiModal').addEventListener('click', () => {
@@ -852,18 +924,15 @@
             document.getElementById('btnHistory').addEventListener('click', openHistoryModal);
 
             updateModeUI();
+            updateRumpunBadge();
             updateHistoryBadge();
             buildAllLocalTemplates();
             renderCurrentTab();
         });
 
         // ==================== MODAL & TOAST ====================
-        function openModal(id) {
-            document.getElementById(id).classList.remove('hidden');
-        }
-        function closeModal(id) {
-            document.getElementById(id).classList.add('hidden');
-        }
+        function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
+        function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
 
         let toastTimer;
         function showToast(msg, type = 'success') {
@@ -897,10 +966,10 @@
             geminiApiKey = val;
             if (val) {
                 localStorage.setItem('sman1cidahu_gemini_key', val);
-                showToast('Gemini API Key disimpan! Siap menggunakan Gemini 3.5 Flash.');
+                showToast('Gemini API Key disimpan! Siap menggunakan gemini-3.5-flash-lite.');
             } else {
                 localStorage.removeItem('sman1cidahu_gemini_key');
-                showToast('API Key kosong. Menggunakan Mode Cerdas Lokal.', 'info');
+                showToast('API Key kosong. Menggunakan Mesin Cerdas Lokal.', 'info');
             }
             updateModeUI();
             closeModal('apiModal');
@@ -911,7 +980,7 @@
             document.getElementById('apiKeyInput').value = '';
             localStorage.removeItem('sman1cidahu_gemini_key');
             updateModeUI();
-            showToast('API Key dihapus. Beralih ke Mode Cerdas Lokal.', 'info');
+            showToast('API Key dihapus. Beralih ke Mesin Cerdas Lokal.', 'info');
         }
 
         function updateModeUI() {
@@ -922,37 +991,146 @@
                 label.textContent = 'Gemini AI Aktif';
             } else {
                 btn.classList.remove('ai-active');
-                label.textContent = 'Mode Cerdas Lokal';
+                label.textContent = 'Mesin Cerdas Lokal';
             }
+        }
+
+        function updateRumpunBadge() {
+            const mapel = document.getElementById('inpMapel').value;
+            const info = BANK_CP_KURMER[mapel] || { rumpun: 'eksakta' };
+            const badge = document.getElementById('rumpunBadge');
+
+            if (info.rumpun === 'eksakta') {
+                badge.textContent = 'Rumpun Eksakta & STEM';
+                badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200';
+            } else if (info.rumpun === 'sosial') {
+                badge.textContent = 'Rumpun Sosial & Humaniora';
+                badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200';
+            } else {
+                badge.textContent = 'Rumpun Bahasa, Seni & Umum';
+                badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-purple-50 text-purple-700 border border-purple-200';
+            }
+        }
+
+        // ==================== PENINGKATAN 1: SMART KEYWORD & SUB-MATERI PARSER ====================
+        function parseSubMateri(rawTopic) {
+            const clean = (rawTopic || '').trim();
+            if (!clean) {
+                return {
+                    judulUtama: 'Materi Pembelajaran',
+                    subTopik: ['Konsep Dasar', 'Prinsip & Mekanisme', 'Aplikasi Kontekstual', 'Analisis & Evaluasi'],
+                    isParsedFromInput: false
+                };
+            }
+
+            let judulUtama = clean;
+            let bagianRincian = '';
+
+            // Deteksi pola dalam kurung: "Hukum Newton (Hukum I, Hukum II, Hukum III, dan Gaya Gesek)"
+            const parenMatch = clean.match(/^([^(]+)\(([^)]+)\)(.*)$/);
+            if (parenMatch) {
+                judulUtama = parenMatch[1].trim();
+                bagianRincian = parenMatch[2].trim();
+            } else if (clean.includes(':')) {
+                const idx = clean.indexOf(':');
+                judulUtama = clean.slice(0, idx).trim();
+                bagianRincian = clean.slice(idx + 1).trim();
+            } else if (/meliputi|yaitu|terdiri dari/i.test(clean)) {
+                const parts = clean.split(/meliputi|yaitu|terdiri dari/i);
+                judulUtama = parts[0].trim();
+                bagianRincian = parts.slice(1).join(' ').trim();
+            } else {
+                bagianRincian = clean;
+            }
+
+            // Pecah bagian rincian berdasarkan koma, titik koma, "dan", "serta"
+            let tokens = bagianRincian
+                .split(/,|;|\s+dan\s+|\s+serta\s+|\s*&\s*/i)
+                .map(s => s.replace(/^[\-\•\d\.\)]+\s*/, '').trim())
+                .filter(s => s.length >= 2);
+
+            // Hapus duplikat
+            tokens = [...new Set(tokens)];
+
+            // Jika hanya menghasilkan 1 frasa tunggal, turunkan 4 aspek pedagogis agar slide & soal tetap bervariasi
+            if (tokens.length <= 1) {
+                const base = judulUtama || clean;
+                return {
+                    judulUtama: base,
+                    subTopik: [
+                        `Konsep Dasar & Karakteristik ${base}`,
+                        `Prinsip Kerja & Struktur ${base}`,
+                        `Penerapan Kontekstual ${base}`,
+                        `Analisis Masalah & Evaluasi ${base}`
+                    ],
+                    isParsedFromInput: false
+                };
+            }
+
+            return {
+                judulUtama,
+                subTopik: tokens,
+                isParsedFromInput: true
+            };
+        }
+
+        function renderSubMateriChips(parsed) {
+            const container = document.getElementById('subMateriChips');
+            if (!container) return;
+            container.innerHTML = parsed.subTopik.map((st, idx) => `
+                <span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 font-medium">
+                    ${idx + 1}. ${escapeHtml(st)}
+                </span>
+            `).join('');
         }
 
         // ==================== FORM DATA & SAMPLE ====================
         function getFormData() {
-            const sekolah = document.getElementById('inpSekolah').value.trim() || 'SMAN 1 Cidahu';
+            const sekolah = document.getElementById('inpSekolah').value.trim() || 'SMA Negeri 1 Cidahu';
             const kepsek = document.getElementById('inpKepsek').value.trim() || 'Encun Sunardi, S.Pd.';
-            const nipKepsek = document.getElementById('inpNipKepsek').value.trim() || '197909212009021001';
+            let nipKepsek = document.getElementById('inpNipKepsek').value.trim() || 'NIP. 197909212009021001';
+            if (!/^NIP/i.test(nipKepsek) && nipKepsek !== '-') nipKepsek = `NIP. ${nipKepsek}`;
+
             const guru = document.getElementById('inpGuru').value.trim() || 'Guru Mata Pelajaran, S.Pd.';
             const nip = document.getElementById('inpNip').value.trim() || '-';
             const tahun = document.getElementById('inpTahun').value.trim() || '2026/2027';
             const semester = document.getElementById('inpSemester').value;
             const fase = document.getElementById('inpFase').value;
-            const waktu = document.getElementById('inpWaktu').value;
-            const mapel = document.getElementById('inpMapel').value.trim() || 'Mata Pelajaran';
+            const waktu = document.getElementById('inpWaktu').value.trim() || '2 x 45 Menit (1 Pertemuan)';
+            const mapel = document.getElementById('inpMapel').value;
             const model = document.getElementById('inpModel').value;
-            const topik = document.getElementById('inpTopik').value.trim() || 'Topik Pembelajaran';
-            const rawTp = document.getElementById('inpTp').value.trim();
+            const topik = document.getElementById('inpTopik').value.trim() || 'Hukum Newton (Hukum I, Hukum II, Hukum III, dan Gaya Gesek)';
+            const useKonteksLokal = document.getElementById('chkKonteksLokal').checked;
 
             const p5List = Array.from(document.querySelectorAll('input[name="p5"]:checked')).map(el => el.value);
             const profilP5 = p5List.length > 0 ? p5List : ['Bernalar Kritis', 'Bergotong Royong', 'Kreatif'];
 
-            const tp = rawTp || `Melalui model pembelajaran ${model}, peserta didik mampu menganalisis konsep ${topik}, menyajikan hasil pemecahan masalah secara kolaboratif dan kritis, serta merefleksikan penerapannya dalam kehidupan sehari-hari.`;
-
             const jmlPg = parseInt(document.getElementById('inpJmlPg').value, 10);
             const jmlUraian = parseInt(document.getElementById('inpJmlUraian').value, 10);
 
+            const parsedTopic = parseSubMateri(topik);
+            const cpData = BANK_CP_KURMER[mapel] || {
+                rumpun: 'eksakta',
+                elemen: 'Pemahaman Konsep & Keterampilan Proses',
+                cpE: `Peserta didik mampu memahami, menerapkan, dan menganalisis konsep dasar ${mapel} dalam kehidupan sehari-hari.`,
+                cpF: `Peserta didik mampu mengevaluasi dan merancang solusi berbasis konsep ${mapel} secara kritis dan kolaboratif.`
+            };
+
+            const isFaseE = fase.includes('Fase E');
+            const cpResmi = isFaseE ? cpData.cpE : cpData.cpF;
+
+            // Turunkan Tujuan Pembelajaran (TP) operasional memakai KKO Taksonomi Bloom
+            const subListStr = parsedTopic.subTopik.join(', ');
+            const tpOperasional = [
+                `Melalui model pembelajaran ${model}, peserta didik mampu <strong>mengidentifikasi</strong> dan <strong>menelaah</strong> konsep fundamental ${parsedTopic.judulUtama} (${subListStr}) secara tepat (C2–C3).`,
+                `Peserta didik mampu <strong>menganalisis</strong> keterkaitan antar variabel dan menyelesaikan studi kasus ${useKonteksLokal ? 'kontekstual di lingkungan Kabupaten Kuningan / kaki Gunung Ciremai' : 'nyata dalam kehidupan sehari-hari'} secara kolaboratif (C4).`,
+                `Peserta didik mampu <strong>merancang</strong> dan <strong>mengevaluasi</strong> simpulan hasil penyelidikan serta mempresentasikannya dengan percaya diri dan bernalar kritis (C5).`
+            ];
+
             return {
                 sekolah, kepsek, nipKepsek, guru, nip, tahun, semester,
-                fase, waktu, mapel, model, profilP5, topik, tp, jmlPg, jmlUraian
+                fase, waktu, mapel, model, profilP5, topik, parsedTopic,
+                useKonteksLokal, cpData, cpResmi, tpOperasional, jmlPg, jmlUraian
             };
         }
 
@@ -960,93 +1138,60 @@
             const samples = [
                 {
                     guru: 'Drs. Asep Saepuloh, M.Pd.',
-                    nip: '197508172003121004',
-                    mapel: 'Biologi',
-                    fase: 'Fase F - Kelas XI',
-                    semester: 'Ganjil',
-                    waktu: '2 JP (2 x 45 Menit)',
-                    topik: 'Sistem Imun dan Mekanisme Pertahanan Tubuh Manusia',
-                    tp: 'Peserta didik mampu membedakan mekanisme pertahanan tubuh nonspesifik dan spesifik serta menganalisis peran imunisasi dalam menjaga kesehatan masyarakat.',
-                    model: 'Problem Based Learning (PBL)'
+                    nip: 'NIP. 197508172003121004',
+                    mapel: 'Fisika',
+                    fase: 'Fase F (Kelas XI)',
+                    topik: 'Hukum Newton (Hukum I, Hukum II, Hukum III, dan Gaya Gesek)',
+                    model: 'Problem Based Learning (PBL)',
+                    lokal: true
                 },
                 {
                     guru: 'Nenden Rahmawati, S.Pd., Gr.',
-                    nip: '198903212019032011',
-                    mapel: 'Matematika',
-                    fase: 'Fase E - Kelas X',
-                    semester: 'Genap',
-                    waktu: '3 JP (3 x 45 Menit)',
-                    topik: 'Sistem Persamaan Linear Tiga Variabel (SPLTV)',
-                    tp: 'Peserta didik dapat memodelkan permasalahan kontekstual ke dalam SPLTV dan menentukan himpunan penyelesaiannya secara tepat dan sistematis.',
-                    model: 'Discovery Learning'
+                    nip: 'NIP. 198903212019032011',
+                    mapel: 'Ekonomi',
+                    fase: 'Fase E (Kelas X)',
+                    topik: 'Kelangkaan, Skala Prioritas, Biaya Peluang, dan Literasi Keuangan',
+                    model: 'Problem Based Learning (PBL)',
+                    lokal: true
                 },
                 {
                     guru: 'Dadan Hamdani, S.Pd.',
-                    nip: '198411092010011015',
+                    nip: 'NIP. 198411092010011015',
+                    mapel: 'Biologi',
+                    fase: 'Fase E (Kelas X)',
+                    topik: 'Keanekaragaman Hayati, Ekosistem, Konservasi, dan Perubahan Lingkungan',
+                    model: 'Project Based Learning (PjBL)',
+                    lokal: true
+                },
+                {
+                    guru: 'Rina Marlina, S.Pd.',
+                    nip: 'NIP. 199105142020122008',
                     mapel: 'Bahasa Indonesia',
-                    fase: 'Fase F - Kelas XII',
-                    semester: 'Ganjil',
-                    waktu: '2 JP (2 x 45 Menit)',
-                    topik: 'Teks Editorial dan Struktur Argumentasi Kritis',
-                    tp: 'Peserta didik mampu mengevaluasi informasi fakta dan opini dalam teks editorial aktual serta menyusun teks editorial bertema isu pendidikan.',
-                    model: 'Project Based Learning (PjBL)'
+                    fase: 'Fase F (Kelas XI)',
+                    topik: 'Teks Argumentasi (Struktur, Kaidah Kebahasaan, Fakta dan Opini)',
+                    model: 'Discovery Learning',
+                    lokal: false
                 }
             ];
 
             const s = samples[Math.floor(Math.random() * samples.length)];
-            document.getElementById('inpSekolah').value = 'SMAN 1 Cidahu';
+            document.getElementById('inpSekolah').value = 'SMA Negeri 1 Cidahu';
             document.getElementById('inpKepsek').value = 'Encun Sunardi, S.Pd.';
-            document.getElementById('inpNipKepsek').value = '197909212009021001';
+            document.getElementById('inpNipKepsek').value = 'NIP. 197909212009021001';
             document.getElementById('inpGuru').value = s.guru;
             document.getElementById('inpNip').value = s.nip;
             document.getElementById('inpMapel').value = s.mapel;
             document.getElementById('inpFase').value = s.fase;
-            document.getElementById('inpSemester').value = s.semester;
-            document.getElementById('inpWaktu').value = s.waktu;
             document.getElementById('inpTopik').value = s.topik;
-            document.getElementById('inpTp').value = s.tp;
             document.getElementById('inpModel').value = s.model;
+            document.getElementById('chkKonteksLokal').checked = s.lokal;
 
-            showToast('Contoh perangkat ajar SMAN 1 Cidahu diisi!', 'info');
+            updateRumpunBadge();
+            generatePerangkat();
+            showToast(`Contoh perangkat ajar ${s.mapel} dimuat!`, 'info');
         }
 
-        // ==================== KOP SURAT & PENGESAHAN HELPER ====================
-        function renderKopSekolah(d) {
-            return `
-                <div class="kop-sekolah">
-                    <img src="${LOGO_URL}" alt="Logo ${escapeHtml(d.sekolah)}">
-                    <div class="kop-sekolah-text">
-                        <p class="kop-instansi">PEMERINTAH DAERAH PROVINSI JAWA BARAT</p>
-						<p class="kop-instansi">DINAS PENDIDIKAN</p>
-						<p class="kop-instansi">CABANG DINAS PENDIDIKAN WILAYAH X</p>
-                        <div class="kop-nama-sekolah">${escapeHtml(d.sekolah.toUpperCase())}</div>
-                        <p class="kop-alamat">Jalan Kertawinangun No. 09 Desa Cidahu Telp. (0232) 870212 Kuningan 45595</p>
-                    </div>
-                </div>
-            `;
-        }
-
-        function renderBlokTandaTangan(d) {
-            return `
-                <table class="signature-block" style="border:none; margin-top:24px; width:100%;">
-                    <tr style="border:none;">
-                        <td style="border:none; width:55%; vertical-align:top;">
-                            Mengetahui,<br>
-                            Kepala ${escapeHtml(d.sekolah)}<br><br><br><br>
-                            <strong><u>${escapeHtml(d.kepsek)}</u></strong><br>
-                            NIP. ${escapeHtml(d.nipKepsek)}
-                        </td>
-                        <td style="border:none; width:45%; vertical-align:top;">
-                            Cidahu, Juli ${d.tahun.split('/')[0] || '2026'}<br>
-                            Guru Mata Pelajaran<br><br><br><br>
-                            <strong><u>${escapeHtml(d.guru)}</u></strong><br>
-                            NIP. ${escapeHtml(d.nip)}
-                        </td>
-                    </tr>
-                </table>
-            `;
-        }
-
+        // ==================== HELPER KOP SURAT & PENGESAHAN ====================
         function escapeHtml(str) {
             return String(str || '')
                 .replace(/&/g, '&amp;')
@@ -1055,59 +1200,114 @@
                 .replace(/"/g, '&quot;');
         }
 
+        function renderKopSekolah(d) {
+            return `
+                <div class="kop-sekolah">
+                    <img src="${LOGO_URL}" alt="Logo SMAN 1 Cidahu">
+                    <div class="kop-sekolah-text">
+                        <p class="kop-instansi">Pemerintah Daerah Provinsi Jawa Barat &bull; Dinas Pendidikan</p>
+                        <div class="kop-nama-sekolah">${escapeHtml(d.sekolah.toUpperCase())}</div>
+                        <p class="kop-alamat">Portal Aplikasi Kegiatan Belajar Mengajar (KBM) &bull; Kurikulum Merdeka Tahun Ajaran ${escapeHtml(d.tahun)}</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderBlokPengesahan(d) {
+            return `
+                <table class="signature-block" style="border:none; margin-top:24px; width:100%;">
+                    <tr style="border:none;">
+                        <td style="border:none; width:55%; vertical-align:top;">
+                            Mengetahui,<br>
+                            Kepala ${escapeHtml(d.sekolah)}<br><br><br><br>
+                            <strong><u>${escapeHtml(d.kepsek)}</u></strong><br>
+                            ${escapeHtml(d.nipKepsek)}
+                        </td>
+                        <td style="border:none; width:45%; vertical-align:top;">
+                            Cidahu, Juli ${d.tahun.split('/')[0] || '2026'}<br>
+                            Guru Mata Pelajaran<br><br><br><br>
+                            <strong><u>${escapeHtml(d.guru)}</u></strong><br>
+                            ${escapeHtml(d.nip)}
+                        </td>
+                    </tr>
+                </table>
+            `;
+        }
+
+        // ==================== PENINGKATAN 5: GENERATOR KONTEKS LOKAL VS UNIVERSAL ====================
+        function getKonteksPayload(d) {
+            const judul = escapeHtml(d.parsedTopic.judulUtama);
+            const sub1 = escapeHtml(d.parsedTopic.subTopik[0] || d.topik);
+            const sub2 = escapeHtml(d.parsedTopic.subTopik[1] || d.topik);
+
+            if (d.useKonteksLokal) {
+                return {
+                    labelMode: 'Konteks Lokal Kabupaten Kuningan & Kaki Gunung Ciremai',
+                    pemantik1: `Pernahkah kalian mengamati fenomena di kawasan kaki Gunung Ciremai, jalur transportasi Cidahu–Kuningan, atau aktivitas UMKM lokal di Kabupaten Kuningan yang berkaitan langsung dengan prinsip <strong>${judul}</strong>?`,
+                    pemantik2: `Bagaimana pemahaman mengenai <em>${sub1}</em> dan <em>${sub2}</em> dapat membantu masyarakat maupun siswa ${escapeHtml(d.sekolah)} merancang solusi yang bermanfaat bagi lingkungan sekitar?`,
+                    stimulusJudul: `Studi Kasus Kontekstual: Penerapan ${judul} di Kabupaten Kuningan & Lingkungan SMAN 1 Cidahu`,
+                    stimulusIsi: `Kabupaten Kuningan yang berada di lereng timur Gunung Ciremai memiliki dinamika alam, pertanian, jalur transportasi menanjak/menurun di wilayah Cidahu, serta pertumbuhan UMKM lokal yang sangat kaya akan fenomena nyata. Dalam kajian <strong>${escapeHtml(d.mapel)}</strong> khususnya topik <strong>${judul}</strong> (${d.parsedTopic.subTopik.map(escapeHtml).join(', ')}), penguasaan konsep ilmiah sangat menentukan ketepatan analisis lapangan. Bersama kelompokmu, lakukan penyelidikan terhadap fenomena tersebut dan rumuskan solusi terukur berbasis data!`,
+                    soalKonteksPrefix: `Di kawasan kaki Gunung Ciremai dan wilayah Kecamatan Cidahu, Kabupaten Kuningan, ditemukan fenomena nyata yang berkaitan dengan penerapan <strong>${sub1}</strong> dan <strong>${sub2}</strong>.`
+                };
+            }
+
+            return {
+                labelMode: 'Konteks Nasional & Universal',
+                pemantik1: `Mengapa pemahaman mendalam mengenai <strong>${judul}</strong> menjadi fondasi penting dalam mempelajari ${escapeHtml(d.mapel)} serta perkembangan ilmu pengetahuan dan teknologi modern?`,
+                pemantik2: `Bagaimana hubungan antara konsep <em>${sub1}</em> dengan <em>${sub2}</em> ketika diterapkan untuk memecahkan permasalahan nyata dalam kehidupan sehari-hari?`,
+                stimulusJudul: `Wacana Pemantik: Analisis Konsep & Penerapan ${judul}`,
+                stimulusIsi: `Dalam perkembangan ilmu pengetahuan dan kehidupan modern, penguasaan konsep <strong>${judul}</strong> (yang mencakup ${d.parsedTopic.subTopik.map(escapeHtml).join(', ')}) menjadi kunci utama untuk menganalisis fenomena secara objektif dan sistematis. Sering kali terjadi kekeliruan pengambilan keputusan akibat kurang tepatnya pemahaman terhadap variabel dan prinsip dasar yang bekerja. Bersama kelompokmu, lakukan telaah mendalam untuk menguraikan hubungan antar sub-konsep dan merumuskan solusi terbaik!`,
+                soalKonteksPrefix: `Dalam suatu kajian ilmiah dan penerapan praktis ${escapeHtml(d.mapel)}, diamati fenomena yang melibatkan prinsip <strong>${sub1}</strong> dan <strong>${sub2}</strong>.`
+            };
+        }
+
         // ==================== SINTAKS MODEL PEMBELAJARAN ====================
-        function getSintaksModel(model, topik) {
-            const safeTopik = escapeHtml(topik);
+        function getSintaksModel(d) {
+            const judul = escapeHtml(d.parsedTopic.judulUtama);
+            const subs = d.parsedTopic.subTopik.map(escapeHtml).join(', ');
             const map = {
                 'Problem Based Learning (PBL)': [
-                    { fase: '1. Orientasi Peserta Didik pada Masalah', desc: `Guru menayangkan fenomena atau studi kasus kontekstual terkait <strong>${safeTopik}</strong>. Peserta didik mengamati dan merumuskan pertanyaan masalah utama secara kritis.` },
-                    { fase: '2. Mengorganisasikan Peserta Didik untuk Belajar', desc: `Guru membagi peserta didik ke dalam kelompok heterogen (4–5 orang), membagikan LKPD, serta memandu pembagian peran penyelidikan dalam kelompok.` },
-                    { fase: '3. Membimbing Penyelidikan Individu & Kelompok', desc: `Peserta didik mengumpulkan informasi dari buku teks, modul ajar, maupun referensi digital terpercaya. Guru berkeliling memberikan bimbingan terarah (<em>scaffolding</em>).` },
-                    { fase: '4. Mengembangkan dan Menyajikan Hasil Karya', desc: `Setiap kelompok menyusun laporan hasil pemecahan masalah pada LKPD atau media presentasi lalu memaparkannya di depan kelas.` },
-                    { fase: '5. Menganalisis & Mengevaluasi Pemecahan Masalah', desc: `Guru bersama peserta didik mengevaluasi argumen setiap kelompok, meluruskan miskonsepsi, dan menarik simpulan konsep <strong>${safeTopik}</strong>.` }
+                    { fase: '1. Orientasi Peserta Didik pada Masalah', desc: `Guru menyajikan fenomena atau studi kasus kontekstual terkait <strong>${judul}</strong> (${subs}). Peserta didik mengamati, mengidentifikasi kejanggalan/masalah, dan merumuskan pertanyaan masalah utama secara kritis.` },
+                    { fase: '2. Mengorganisasikan Peserta Didik untuk Belajar', desc: `Guru membagi peserta didik ke dalam kelompok heterogen (4–5 orang), membagikan LKPD berbasis rumpun ${escapeHtml(d.mapel)}, dan memandu pembagian tugas penyelidikan sub-materi.` },
+                    { fase: '3. Membimbing Penyelidikan Individu & Kelompok', desc: `Peserta didik mengumpulkan informasi dari buku sumber, bahan ajar, maupun referensi digital untuk menganalisis <em>${subs}</em>. Guru berkeliling melakukan pendampingan diferensiasi proses.` },
+                    { fase: '4. Mengembangkan dan Menyajikan Hasil Karya', desc: `Kelompok menyusun hasil analisis dan pembuktian pada LKPD atau media presentasi singkat, lalu memaparkannya di depan kelas.` },
+                    { fase: '5. Menganalisis & Mengevaluasi Pemecahan Masalah', desc: `Guru bersama peserta didik mengevaluasi ketepatan argumen setiap kelompok, meluruskan miskonsepsi, dan merumuskan simpulan konsep <strong>${judul}</strong>.` }
                 ],
                 'Project Based Learning (PjBL)': [
-                    { fase: '1. Pertanyaan Mendasar (Essential Question)', desc: `Guru mengajukan pertanyaan pemantik yang menantang peserta didik merancang produk atau solusi kreatif berbasis konsep <strong>${safeTopik}</strong>.` },
-                    { fase: '2. Mendesain Perencanaan Proyek', desc: `Kelompok merancang konsep produk, menentukan alat/bahan, dan menyepakati kriteria penilaian produk pembelajaran.` },
-                    { fase: '3. Menyusun Jadwal Pembuatan', desc: `Guru dan peserta didik menyepakati linimasa pengerjaan proyek serta pembagian tanggung jawab masing-masing anggota.` },
-                    { fase: '4. Memonitor Keaktifan & Perkembangan Proyek', desc: `Peserta didik mengeksekusi pembuatan proyek sementara guru memantau progres, membimbing kendala teknis, dan mengobservasi dimensi Profil Pelajar Pancasila.` },
-                    { fase: '5 & 6. Menguji Hasil & Evaluasi Pengalaman Belajar', desc: `Kelompok mempresentasikan produk akhir, menerima umpan balik sejawat, dan melakukan refleksi pengalaman belajar.` }
+                    { fase: '1. Pertanyaan Mendasar (Essential Question)', desc: `Guru mengajukan pertanyaan pemantik menantang agar peserta didik merancang karya/produk nyata yang mengaplikasikan prinsip <strong>${judul}</strong> (${subs}).` },
+                    { fase: '2. Mendesain Perencanaan Proyek', desc: `Kelompok menyusun rancangan proyek, alat/bahan, serta kriteria keberhasilan produk sesuai rubrik penilaian.` },
+                    { fase: '3. Menyusun Jadwal Pembuatan', desc: `Guru dan peserta didik menyepakati linimasa penyelesaian tahapan proyek serta pembagian tanggung jawab tiap anggota.` },
+                    { fase: '4. Memonitor Keaktifan & Perkembangan Proyek', desc: `Peserta didik mengeksekusi proyek sementara guru memantau kemajuan, membimbing kendala teknis, dan mengobservasi dimensi Profil Pelajar Pancasila.` },
+                    { fase: '5 & 6. Menguji Hasil & Evaluasi Pengalaman Belajar', desc: `Setiap kelompok mendemonstrasikan produk akhir, menerima umpan balik sejawat, dan merefleksikan proses belajar.` }
                 ],
                 'Discovery Learning': [
-                    { fase: '1. Pemberian Rangsangan (Stimulation)', desc: `Guru menyajikan demonstrasi atau ilustrasi fenomena yang berkaitan dengan <strong>${safeTopik}</strong> untuk membangkitkan rasa ingin tahu siswa.` },
-                    { fase: '2. Identifikasi Masalah (Problem Statement)', desc: `Peserta didik mengidentifikasi masalah konseptual utama dan merumuskan hipotesis sementara.` },
-                    { fase: '3. Pengumpulan Data (Data Collection)', desc: `Peserta didik melakukan eksplorasi data atau pengamatan terpandu sesuai instruksi pada LKPD.` },
-                    { fase: '4. Pengolahan Data (Data Processing)', desc: `Kelompok mengklasifikasikan, menganalisis, dan menafsirkan data temuan secara kolaboratif.` },
-                    { fase: '5 & 6. Pembuktian & Menarik Simpulan', desc: `Peserta didik memverifikasi hasil olah data dengan teori pada sumber belajar lalu merumuskan generalisasi konsep.` }
+                    { fase: '1. Pemberian Rangsangan (Stimulation)', desc: `Guru menyajikan demonstrasi atau ilustrasi fenomena yang berkaitan dengan <strong>${judul}</strong> untuk menumbuhkan rasa ingin tahu peserta didik.` },
+                    { fase: '2. Identifikasi Masalah (Problem Statement)', desc: `Peserta didik mengidentifikasi permasalahan konseptual pada <em>${subs}</em> dan merumuskan hipotesis awal.` },
+                    { fase: '3. Pengumpulan Data (Data Collection)', desc: `Peserta didik melakukan eksplorasi data, pengamatan, atau telaah teks terpandu sesuai instruksi pada LKPD.` },
+                    { fase: '4. Pengolahan Data (Data Processing)', desc: `Kelompok mengklasifikasikan, menghitung/menafsirkan, dan membandingkan data temuan secara kolaboratif.` },
+                    { fase: '5 & 6. Pembuktian & Menarik Simpulan', desc: `Peserta didik memverifikasi hasil olah data dengan teori pada sumber belajar lalu menyimpulkan prinsip umum <strong>${judul}</strong>.` }
                 ],
                 'Inquiry Learning': [
-                    { fase: '1. Orientasi & Merumuskan Masalah', desc: `Guru memandu peserta didik merumuskan pertanyaan investigatif seputar <strong>${safeTopik}</strong>.` },
+                    { fase: '1. Orientasi & Merumuskan Masalah', desc: `Guru memandu peserta didik merumuskan pertanyaan investigatif seputar <strong>${judul}</strong> (${subs}).` },
                     { fase: '2. Merumuskan Hipotesis', desc: `Peserta didik mengajukan dugaan sementara yang logis berdasarkan pengetahuan prasyarat.` },
-                    { fase: '3. Mengumpulkan Bukti & Data', desc: `Peserta didik menelusuri fakta empiris dan literatur terkait permasalahan yang dikaji.` },
+                    { fase: '3. Mengumpulkan Bukti & Data', desc: `Peserta didik menelusuri fakta empiris dan literatur terpercaya terkait permasalahan yang dikaji.` },
                     { fase: '4. Menguji Hipotesis', desc: `Peserta didik membandingkan data temuan dengan hipotesis awal secara objektif dan bernalar kritis.` },
-                    { fase: '5. Merumuskan Kesimpulan', desc: `Peserta didik menyusun simpulan ilmiah teruji dan mempresentasikannya di forum diskusi kelas.` }
+                    { fase: '5. Merumuskan Kesimpulan', desc: `Peserta didik menyusun simpulan ilmiah teruji dan mempresentasikannya dalam forum kelas.` }
                 ],
                 'Pembelajaran Berdiferensiasi': [
-                    { fase: '1. Pemetaan Kesiapan & Diferensiasi Konten', desc: `Guru menyajikan materi <strong>${safeTopik}</strong> dalam format beragam: infografis visual, penjelasan diskusi, dan panduan praktik sesuai profil belajar siswa.` },
-                    { fase: '2. Diferensiasi Proses (Pendampingan Berjenjang)', desc: `Kelompok bekerja sesuai tingkat kesiapan; guru memberikan bimbingan terstruktur bagi kelompok dasar dan tantangan HOTS bagi kelompok mahir.` },
-                    { fase: '3. Diferensiasi Produk (Unjuk Pemahaman)', desc: `Peserta didik memilih bentuk karya pemahaman materi (peta konsep, poster infografis, esai ringkas, atau presentasi).` },
-                    { fase: '4. Galeri Belajar & Refleksi Penguatan', desc: `Peserta didik saling mengapresiasi karya melalui <em>Gallery Walk</em> dan menyimpulkan konsep bersama guru.` }
+                    { fase: '1. Pemetaan Kesiapan & Diferensiasi Konten', desc: `Guru menyediakan bahan belajar <strong>${judul}</strong> dalam 3 format: infografis visual, rekaman/penjelasan diskusi, dan panduan praktik/eksplorasi.` },
+                    { fase: '2. Diferensiasi Proses (Pendampingan Berjenjang)', desc: `Kelompok mengeksplorasi <em>${subs}</em> sesuai tingkat kesiapan; guru memberi bimbingan terstruktur pada kelompok dasar dan tantangan HOTS pada kelompok mahir.` },
+                    { fase: '3. Diferensiasi Produk (Unjuk Pemahaman)', desc: `Peserta didik memilih bentuk laporan pemahaman (peta konsep, poster infografis, laporan analisis, atau simulasi singkat).` },
+                    { fase: '4. Galeri Belajar & Penguatan Konsep', desc: `Peserta didik saling mengapresiasi karya melalui <em>Gallery Walk</em> dan menyimpulkan konsep bersama guru.` }
                 ]
             };
-            return map[model] || map['Problem Based Learning (PBL)'];
+            return map[d.model] || map['Problem Based Learning (PBL)'];
         }
 
-        // ==================== LOCAL SMART TEMPLATES ====================
-        function buildAllLocalTemplates() {
-            const d = getFormData();
-            docsStore.modul = buildModulHTML(d);
-            docsStore.lkpd = buildLkpdHTML(d);
-            docsStore.media = buildMediaHTML(d);
-            docsStore.soal = buildSoalHTML(d);
-        }
-
+        // ==================== DOKUMEN 1: MODUL AJAR / RPP (DENGAN CP RESMI, DIAGNOSTIK & DIFERENSIASI) ====================
         function buildModulHTML(d) {
-            const sintaks = getSintaksModel(d.model, d.topik);
+            const konteks = getKonteksPayload(d);
+            const sintaks = getSintaksModel(d);
             const sintaksRows = sintaks.map(s => `
                 <tr>
                     <td style="width:28%;"><strong>${s.fase}</strong></td>
@@ -1115,7 +1315,8 @@
                 </tr>
             `).join('');
 
-            const p5Items = d.profilP5.map(p => `<li><strong>${escapeHtml(p)}:</strong> Diintegrasikan dalam diskusi kelompok, analisis masalah berbasis data, dan penyajian hasil karya.</li>`).join('');
+            const p5Items = d.profilP5.map(p => `<li><strong>${escapeHtml(p)}:</strong> Diintegrasikan secara nyata dalam kolaborasi kelompok, analisis berbasis bukti, dan penyajian karya.</li>`).join('');
+            const tpItems = d.tpOperasional.map(tp => `<li>${tp}</li>`).join('');
 
             return `
                 ${renderKopSekolah(d)}
@@ -1133,7 +1334,7 @@
                     <tr>
                         <th>Nama Penyusun</th>
                         <td>${escapeHtml(d.guru)}</td>
-                        <th>Semester / TP</th>
+                        <th>Semester / TA</th>
                         <td>${escapeHtml(d.semester)} / ${escapeHtml(d.tahun)}</td>
                     </tr>
                     <tr>
@@ -1149,38 +1350,69 @@
                         <td>${escapeHtml(d.model)}</td>
                     </tr>
                     <tr>
-                        <th>Materi Pokok / Topik</th>
-                        <td colspan="3"><strong>${escapeHtml(d.topik)}</strong></td>
+                        <th>Materi Pokok & Sub-Materi</th>
+                        <td colspan="3"><strong>${escapeHtml(d.topik)}</strong><br><span style="font-size:8.5pt; color:#475569;">Pendekatan Konteks: ${escapeHtml(konteks.labelMode)}</span></td>
                     </tr>
                 </table>
 
-                <h3>1. Kompetensi Awal</h3>
-                <p>Peserta didik telah memahami konsep dasar prasyarat pada mata pelajaran <strong>${escapeHtml(d.mapel)}</strong> dan mampu menghubungkannya dengan fenomena awal terkait <strong>${escapeHtml(d.topik)}</strong>.</p>
+                <h3>1. Kompetensi Awal & Asesmen Diagnostik Kesiapan Belajar</h3>
+                <p>Peserta didik telah menguasai pengetahuan prasyarat dasar pada mata pelajaran <strong>${escapeHtml(d.mapel)}</strong> sebelum mempelajari <strong>${escapeHtml(d.parsedTopic.judulUtama)}</strong>. Untuk memetakan kesiapan awal (asesmen diagnostik kognitif), guru mengajukan 3 pertanyaan cepat di awal sesi:</p>
+                <ol>
+                    <li>Apa istilah atau konsep dasar yang langsung terlintas saat mendengar kata <em>"${escapeHtml(d.parsedTopic.judulUtama)}"</em>?</li>
+                    <li>Sebutkan satu contoh nyata di sekitar kita yang berkaitan dengan <em>${escapeHtml(d.parsedTopic.subTopik[0] || d.topik)}</em>!</li>
+                    <li>Menurut pendapatmu, mengapa kita perlu memahami cara kerja <em>${escapeHtml(d.parsedTopic.subTopik[1] || d.parsedTopic.judulUtama)}</em> secara ilmiah?</li>
+                </ol>
 
                 <h3>2. Profil Pelajar Pancasila</h3>
                 <ul>${p5Items}</ul>
 
-                <h3>3. Sarana, Prasarana, dan Target Peserta Didik</h3>
-                <ul>
-                    <li><strong>Sarana & Prasarana:</strong> Ruang kelas, LCD Proyektor / Smart TV, laptop, papan tulis, LKPD, serta koneksi internet untuk penelusuran sumber belajar.</li>
-                    <li><strong>Sumber Belajar:</strong> Buku Paket ${escapeHtml(d.mapel)} Kemendikbudristek (${escapeHtml(d.fase)}), bahan tayang guru, dan referensi kontekstual.</li>
-                    <li><strong>Target Peserta Didik:</strong> Peserta didik reguler/tipikal (dengan diferensiasi proses dan produk sesuai kesiapan belajar).</li>
-                </ul>
+                <h3>3. Pemetaan Pembelajaran Berdiferensiasi</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width:20%;">Aspek Diferensiasi</th>
+                            <th style="width:27%;">Gaya Belajar Visual</th>
+                            <th style="width:27%;">Gaya Belajar Auditori</th>
+                            <th style="width:26%;">Gaya Belajar Kinestetik</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Diferensiasi Konten</strong></td>
+                            <td>Infografis, bagan alur, dan peta konsep <em>${escapeHtml(d.parsedTopic.judulUtama)}</em>.</td>
+                            <td>Penjelasan interaktif guru, diskusi kelompok, dan tanya jawab lisan.</td>
+                            <td>Simulasi langsung, pengamatan objek nyata, atau demonstrasi kasus.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diferensiasi Proses</strong></td>
+                            <td colspan="3">Kelompok dengan kesiapan awal mendapatkan panduan bertahap (<em>scaffolding</em>) pada LKPD, sedangkan kelompok mahir diberikan tantangan analisis kasus HOTS lanjutan.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diferensiasi Produk</strong></td>
+                            <td>Poster infografis / peta konsep terstruktur.</td>
+                            <td>Presentasi lisan &amp; sesi tanya jawab interaktif.</td>
+                            <td>Laporan hasil uji/praktik atau peragaan solusi.</td>
+                        </tr>
+                    </tbody>
+                </table>
 
                 <h2>B. KOMPONEN INTI</h2>
-                <h3>1. Capaian / Tujuan Pembelajaran</h3>
-                <p>${escapeHtml(d.tp)}</p>
+                <h3>1. Elemen & Capaian Pembelajaran (CP) Resmi Kurikulum Merdeka</h3>
+                <p><strong>Elemen (${escapeHtml(d.cpData.elemen)}):</strong> ${escapeHtml(d.cpResmi)}</p>
 
-                <h3>2. Pemahaman Bermakna</h3>
-                <p>Penguasaan konsep <strong>${escapeHtml(d.topik)}</strong> melatih peserta didik berpikir sistematis, analitis, dan solutif dalam menghadapi permasalahan nyata di kehidupan sehari-hari maupun studi lanjut.</p>
+                <h3>2. Tujuan Pembelajaran Operasional (Taksonomi Bloom C2–C5)</h3>
+                <ol>${tpItems}</ol>
 
-                <h3>3. Pertanyaan Pemantik</h3>
+                <h3>3. Pemahaman Bermakna</h3>
+                <p>Penguasaan terhadap <strong>${escapeHtml(d.parsedTopic.judulUtama)}</strong> (${d.parsedTopic.subTopik.map(escapeHtml).join(', ')}) membekali peserta didik kemampuan berpikir sistematis, analitis, dan solutif dalam menyikapi fenomena nyata di kehidupan sehari-hari.</p>
+
+                <h3>4. Pertanyaan Pemantik</h3>
                 <ol>
-                    <li><em>"Mengapa pemahaman mengenai ${escapeHtml(d.topik)} sangat relevan dengan perkembangan kehidupan kita saat ini?"</em></li>
-                    <li><em>"Bagaimana penerapan konsep ${escapeHtml(d.topik)} dalam menyelesaikan persoalan nyata di lingkungan sekitar?"</em></li>
+                    <li><em>"${konteks.pemantik1}"</em></li>
+                    <li><em>"${konteks.pemantik2}"</em></li>
                 </ol>
 
-                <h3>4. Langkah-Langkah Kegiatan Pembelajaran (${escapeHtml(d.model)})</h3>
+                <h3>5. Langkah-Langkah Kegiatan Pembelajaran (${escapeHtml(d.model)})</h3>
                 <table>
                     <thead>
                         <tr>
@@ -1193,9 +1425,9 @@
                             <td><strong>Pendahuluan</strong><br><span style="color:#475569;">(&plusmn; 15 Menit)</span></td>
                             <td>
                                 <ul>
-                                    <li>Guru membuka pembelajaran dengan salam, berdoa bersama, dan memeriksa kehadiran peserta didik.</li>
-                                    <li><strong>Apersepsi:</strong> Mengaitkan pengetahuan prasyarat dengan topik <strong>${escapeHtml(d.topik)}</strong> melalui tanya jawab interaktif.</li>
-                                    <li><strong>Motivasi:</strong> Menyampaikan pertanyaan pemantik, tujuan pembelajaran, serta garis besar asesmen.</li>
+                                    <li>Guru membuka pembelajaran dengan salam, doa bersama, dan memeriksa kehadiran peserta didik.</li>
+                                    <li><strong>Apersepsi &amp; Diagnostik Awal:</strong> Mengajukan 3 pertanyaan diagnostik cepat terkait <strong>${escapeHtml(d.parsedTopic.judulUtama)}</strong> untuk memetakan kesiapan belajar siswa.</li>
+                                    <li><strong>Motivasi:</strong> Menyampaikan pertanyaan pemantik, tujuan pembelajaran operasional, dan alur asesmen.</li>
                                 </ul>
                             </td>
                         </tr>
@@ -1204,9 +1436,9 @@
                             <td><strong>Penutup</strong><br><span style="color:#475569;">(&plusmn; 15 Menit)</span></td>
                             <td>
                                 <ul>
-                                    <li>Peserta didik bersama guru menyimpulkan poin-poin kunci pembelajaran hari ini.</li>
-                                    <li>Guru memberikan asesmen formatif singkat dan memandu refleksi pembelajaran.</li>
-                                    <li>Guru menginformasikan materi pertemuan selanjutnya dan menutup kelas dengan doa serta salam.</li>
+                                    <li>Peserta didik bersama guru menyimpulkan poin-poin kunci dari seluruh sub-materi hari ini.</li>
+                                    <li>Guru memberikan kuis formatif singkat dan memandu refleksi pembelajaran.</li>
+                                    <li>Guru menginformasikan agenda pertemuan berikutnya dan menutup kelas dengan doa serta salam.</li>
                                 </ul>
                             </td>
                         </tr>
@@ -1215,45 +1447,54 @@
 
                 <h2>C. ASESMEN, PENGAYAAN & REMEDIAL</h2>
                 <ul>
-                    <li><strong>Asesmen Diagnostik:</strong> Tanya jawab lisan pada awal pembelajaran untuk memetakan kesiapan belajar.</li>
+                    <li><strong>Asesmen Diagnostik:</strong> 3 pertanyaan pemetaan kesiapan awal di tahap pendahuluan.</li>
                     <li><strong>Asesmen Formatif:</strong> Observasi Profil Pelajar Pancasila selama diskusi kelompok serta penilaian kinerja LKPD.</li>
-                    <li><strong>Asesmen Sumatif:</strong> Tes tertulis (Pilihan Ganda & Uraian HOTS) di akhir lingkup materi.</li>
-                    <li><strong>Pengayaan & Remedial:</strong> Peserta didik yang melampaui KKTP diberikan tantangan studi kasus lanjutan; peserta didik yang belum tuntas diberikan bimbingan tutor sebaya dan latihan terstruktur.</li>
+                    <li><strong>Asesmen Sumatif:</strong> Tes tertulis (Pilihan Ganda &amp; Uraian bertingkat C2–C5) di akhir lingkup materi.</li>
+                    <li><strong>Pengayaan &amp; Remedial:</strong> Peserta didik yang melampaui KKTP diberikan tugas analisis kasus lanjutan; peserta didik yang belum tuntas mendapatkan pendampingan tutor sebaya dan latihan terbimbing.</li>
                 </ul>
 
-                <h3>Refleksi Guru & Peserta Didik</h3>
-                <table>
-                    <tr>
-                        <th style="width:50%;">Refleksi Peserta Didik</th>
-                        <th style="width:50%;">Refleksi Guru</th>
-                    </tr>
-                    <tr>
-                        <td>
-                            <ol>
-                                <li>Konsep apa dari <strong>${escapeHtml(d.topik)}</strong> yang paling kalian kuasai hari ini?</li>
-                                <li>Bagian mana yang masih memerlukan penjelasan lebih lanjut?</li>
-                            </ol>
-                        </td>
-                        <td>
-                            <ol>
-                                <li>Apakah sintaks ${escapeHtml(d.model)} terlaksana sesuai alokasi waktu?</li>
-                                <li>Bagaimana keterlibatan aktif seluruh peserta didik dalam diskusi?</li>
-                            </ol>
-                        </td>
-                    </tr>
-                </table>
-
-                ${renderBlokTandaTangan(d)}
+                ${renderBlokPengesahan(d)}
             `;
         }
 
+        // ==================== DOKUMEN 2: LKPD SISWA (ADAPTASI RUMPUN MAPEL + SUB-MATERI) ====================
         function buildLkpdHTML(d) {
-            const sintaks = getSintaksModel(d.model, d.topik);
-            const aktivitasRows = sintaks.slice(0, 3).map((s, idx) => `
+            const konteks = getKonteksPayload(d);
+            const rumpun = d.cpData.rumpun;
+            const subs = d.parsedTopic.subTopik;
+
+            // Adaptasi Struktur Kolom & Instruksi LKPD berdasarkan Rumpun Mata Pelajaran
+            let konfigurasiRumpun = {
+                judulBagianD: 'D. LEMBAR PENYELIDIKAN & PENGOLAHAN DATA ILMIAH (RUMPUN EKSAKTA / STEM)',
+                kolom1: 'Sub-Materi & Rumusan Hipotesis',
+                kolom2: 'Variabel Percobaan / Langkah Algoritma',
+                kolom3: 'Pengolahan Data & Pembuktian Ilmiah',
+                tugasSub: (st) => `Rumuskan dugaan awal & identifikasi variabel/komponen utama pada <strong>${escapeHtml(st)}</strong>.`
+            };
+
+            if (rumpun === 'sosial') {
+                konfigurasiRumpun = {
+                    judulBagianD: 'D. LEMBAR TELAAH FENOMENA & ANALISIS KEBIJAKAN (RUMPUN SOSIAL & HUMANIORA)',
+                    kolom1: 'Sub-Materi & Fakta Sosial',
+                    kolom2: 'Pemetaan Faktor Sebab-Akibat',
+                    kolom3: 'Studi Kasus & Argumentasi Solusi',
+                    tugasSub: (st) => `Identifikasi fakta/gejala sosial yang terjadi pada aspek <strong>${escapeHtml(st)}</strong>.`
+                };
+            } else if (rumpun === 'bahasa') {
+                konfigurasiRumpun = {
+                    judulBagianD: 'D. LEMBAR TELAAH STRUKTUR & PRODUKSI KARYA (RUMPUN BAHASA, SENI & UMUM)',
+                    kolom1: 'Sub-Materi & Telaah Struktur/Kaidah',
+                    kolom2: 'Interpretasi Makna / Teknik Penerapan',
+                    kolom3: 'Rancangan Produksi Karya / Unjuk Kerja',
+                    tugasSub: (st) => `Telaah kaidah, struktur, atau prinsip teknik dasar pada <strong>${escapeHtml(st)}</strong>.`
+                };
+            }
+
+            const tabelRows = subs.map((st, idx) => `
                 <tr>
                     <td style="text-align:center;">${idx + 1}</td>
-                    <td><strong>${s.fase}</strong><br><span style="font-size:8.5pt; color:#475569;">Eksplorasi & analisis konsep ${escapeHtml(d.topik)}</span></td>
-                    <td style="height:48px;"></td>
+                    <td>${konfigurasiRumpun.tugasSub(st)}</td>
+                    <td style="height:54px;"></td>
                     <td></td>
                 </tr>
             `).join('');
@@ -1265,7 +1506,7 @@
 
                 <table>
                     <tr>
-                        <th style="width:22%;">Materi Pokok / Topik</th>
+                        <th style="width:22%;">Materi Pokok</th>
                         <td colspan="3"><strong>${escapeHtml(d.topik)}</strong></td>
                     </tr>
                     <tr>
@@ -1285,54 +1526,53 @@
                 </table>
 
                 <h2>A. TUJUAN PEMBELAJARAN</h2>
-                <p>${escapeHtml(d.tp)}</p>
+                <ol>${d.tpOperasional.map(tp => `<li>${tp}</li>`).join('')}</ol>
 
                 <h2>B. PETUNJUK PENGERJAAN</h2>
                 <ol>
                     <li>Mulailah kegiatan dengan berdoa dan membagi peran tugas di dalam kelompok secara adil.</li>
-                    <li>Cermati stimulus permasalahan di bawah ini, lalu eksplorasi konsep menggunakan buku sumber ${escapeHtml(d.mapel)}.</li>
-                    <li>Isilah tabel hasil pengamatan dan jawablah pertanyaan analisis secara runtut dan logis.</li>
-                    <li>Siapkan perwakilan kelompok untuk mempresentasikan hasil diskusi di depan kelas.</li>
+                    <li>Cermati wacana stimulus di bawah ini, lalu eksplorasi konsep menggunakan buku paket ${escapeHtml(d.mapel)} atau sumber referensi terpercaya.</li>
+                    <li>Lengkapi tabel kerja sesuai pembagian sub-materi dan jawablah pertanyaan analisis secara sistematis.</li>
                 </ol>
 
-                <h2>C. STIMULUS & RINGKASAN MATERI KONTEKSTUAL</h2>
+                <h2>C. STIMULUS & STUDI KASUS KONTEKSTUAL</h2>
                 <div style="background:#f8fafc; border:1px solid #cbd5e1; border-left:4px solid #4f46e5; padding:12px; border-radius:6px; margin-bottom:12px;">
-                    <p style="margin-bottom:4px;"><strong>Wacana Pemantik: Penerapan ${escapeHtml(d.topik)}</strong></p>
-                    <p style="margin-bottom:0;">Dalam perkembangan ilmu pengetahuan dan kehidupan masyarakat modern, penguasaan <strong>${escapeHtml(d.topik)}</strong> menjadi kunci penting untuk mengambil keputusan yang akurat dan berbasis data. Sering kali muncul permasalahan di lapangan akibat kurang tepatnya analisis terhadap faktor-faktor yang memengaruhi sistem tersebut. Bersama kelompokmu, lakukan investigasi untuk menguraikan akar penyebab masalah dan merumuskan solusi terbaik berbasis konsep ${escapeHtml(d.mapel)}!</p>
+                    <p style="margin-bottom:4px;"><strong>${konteks.stimulusJudul}</strong></p>
+                    <p style="margin-bottom:0;">${konteks.stimulusIsi}</p>
                 </div>
 
-                <h2>D. LANGKAH AKTIVITAS & TABEL KERJA SISWA (${escapeHtml(d.model)})</h2>
-                <p>Diskusikan bersama kelompok dan lengkapi tabel hasil analisis sesuai tahapan aktivitas berikut:</p>
+                <h2>${konfigurasiRumpun.judulBagianD}</h2>
+                <p>Diskusikan bersama kelompokmu untuk melengkapi analisis setiap sub-materi berikut:</p>
                 <table>
                     <thead>
                         <tr>
-                            <th style="width:7%; text-align:center;">No</th>
-                            <th style="width:33%;">Tahapan Aktivitas Siswa</th>
-                            <th style="width:30%;">Temuan Data / Fakta Lapangan</th>
-                            <th style="width:30%;">Analisis Konsep & Solusi</th>
+                            <th style="width:6%; text-align:center;">No</th>
+                            <th style="width:32%;">${konfigurasiRumpun.kolom1}</th>
+                            <th style="width:31%;">${konfigurasiRumpun.kolom2}</th>
+                            <th style="width:31%;">${konfigurasiRumpun.kolom3}</th>
                         </tr>
                     </thead>
                     <tbody>
-                        ${aktivitasRows}
+                        ${tabelRows}
                     </tbody>
                 </table>
 
-                <h2>E. PERTANYAAN ANALISIS & KESIMPULAN</h2>
+                <h2>E. PERTANYAAN ANALISIS (HOTS) & KESIMPULAN</h2>
                 <ol>
-                    <li>Jelaskan hubungan logis antara konsep utama <strong>${escapeHtml(d.topik)}</strong> dengan studi kasus yang telah kelompok kalian analisis!<br>
+                    <li>Jelaskan hubungan logis antara <strong>${escapeHtml(subs[0] || d.topik)}</strong> dengan <strong>${escapeHtml(subs[1] || d.parsedTopic.judulUtama)}</strong> berdasarkan hasil eksplorasi kelompok kalian!<br>
                     <div style="border-bottom:1px dashed #94a3b8; height:24px; margin-bottom:4px;"></div>
                     <div style="border-bottom:1px dashed #94a3b8; height:24px; margin-bottom:8px;"></div></li>
 
-                    <li>Apa risiko atau kendala yang akan terjadi jika prinsip dalam <strong>${escapeHtml(d.topik)}</strong> diabaikan? Berikan argumen kalian!<br>
+                    <li>Apa dampak atau kendala yang muncul apabila prinsip dalam <strong>${escapeHtml(d.parsedTopic.judulUtama)}</strong> tidak diterapkan secara tepat pada studi kasus di atas? Berikan argumen kritis kalian!<br>
                     <div style="border-bottom:1px dashed #94a3b8; height:24px; margin-bottom:4px;"></div>
                     <div style="border-bottom:1px dashed #94a3b8; height:24px; margin-bottom:8px;"></div></li>
 
-                    <li>Tuliskan kesimpulan akhir hasil kerja kelompok kalian:<br>
+                    <li>Rumuskan kesimpulan akhir kelompok kalian:<br>
                     <div style="border-bottom:1px dashed #94a3b8; height:24px; margin-bottom:4px;"></div>
                     <div style="border-bottom:1px dashed #94a3b8; height:24px; margin-bottom:8px;"></div></li>
                 </ol>
 
-                <h2>F. RUBRIK PENILAIAN LKPD</h2>
+                <h2>F. RUBRIK PENILAIAN KINERJA LKPD</h2>
                 <table>
                     <thead>
                         <tr>
@@ -1342,90 +1582,91 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td>Kelengkapan dan ketepatan isi tabel eksplorasi konsep</td>
-                            <td style="text-align:center;">35</td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td>Ketajaman analisis jawaban pada pertanyaan diskusi (HOTS)</td>
-                            <td style="text-align:center;">40</td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td>Kerja sama kelompok (Bergotong Royong) dan kualitas presentasi</td>
-                            <td style="text-align:center;">25</td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <th style="text-align:right;">TOTAL NILAI LKPD</th>
-                            <th style="text-align:center;">100</th>
-                            <th></th>
-                        </tr>
+                        <tr><td>Ketepatan pengisian tabel penyelidikan/telaah seluruh sub-materi</td><td style="text-align:center;">35</td><td></td></tr>
+                        <tr><td>Ketajaman analisis jawaban pada pertanyaan diskusi (C4–C5)</td><td style="text-align:center;">40</td><td></td></tr>
+                        <tr><td>Kolaborasi kelompok (Bergotong Royong) dan kejelasan presentasi</td><td style="text-align:center;">25</td><td></td></tr>
+                        <tr><th style="text-align:right;">TOTAL NILAI LKPD</th><th style="text-align:center;">100</th><th></th></tr>
                     </tbody>
                 </table>
             `;
         }
 
+        // ==================== DOKUMEN 3: MEDIA AJAR (SLIDE DINAMIS SESUAI SUB-MATERI + ICE BREAKING) ====================
         function buildMediaHTML(d) {
+            const konteks = getKonteksPayload(d);
+            const subs = d.parsedTopic.subTopik;
+
             const slides = [
                 {
                     no: 'SLIDE 1',
                     judul: 'Halaman Judul & Identitas Pertemuan',
-                    layar: [`${d.mapel.toUpperCase()} — ${d.fase}`, `Topik: ${d.topik}`, `Penyusun: ${d.guru} (${d.sekolah})`],
-                    visual: `Latar belakang bersih dengan logo SMAN 1 Cidahu di pojok kanan atas dan ilustrasi tematik ${d.mapel}.`,
-                    catatan: `Tampilkan saat siswa bersiap memulai pelajaran. Sapa siswa dengan hangat dan pastikan kesiapan kelas.`
+                    layar: [`${d.mapel.toUpperCase()} — ${d.fase}`, `Materi: ${d.topik}`, `Penyusun: ${d.guru} (${d.sekolah})`],
+                    visual: `Latar bersih dengan logo SMAN 1 Cidahu di pojok kanan atas dan ilustrasi tematik ${d.mapel}.`,
+                    catatan: `Tampilkan saat siswa bersiap memulai pelajaran. Sapa siswa dengan hangat dan pastikan kesiapan belajar.`
                 },
                 {
                     no: 'SLIDE 2',
-                    judul: 'Apersepsi & Pertanyaan Pemantik',
-                    layar: [`Kilas balik materi prasyarat sebelumnya.`, `Pemantik 1: Mengapa ${d.topik} penting dipelajari?`, `Pemantik 2: Apa dampaknya dalam kehidupan nyata?`],
-                    visual: `Dua gambar kontras (before-after atau studi kasus nyata) yang memicu diskusi kelas.`,
-                    catatan: `Berikan kesempatan 2–3 siswa menjawab secara spontan untuk menggali pengetahuan awal mereka.`
+                    judul: 'Asesmen Diagnostik Awal & Pertanyaan Pemantik',
+                    layar: [
+                        `Cek Kesiapan Awal: Apa yang kalian ketahui tentang ${d.parsedTopic.judulUtama}?`,
+                        konteks.pemantik1.replace(/<[^>]+>/g, ''),
+                        konteks.pemantik2.replace(/<[^>]+>/g, '')
+                    ],
+                    visual: `Dua foto perbandingan fenomena nyata yang memancing rasa ingin tahu siswa.`,
+                    catatan: `Gunakan 3 menit untuk menggali pengalaman awal siswa sebelum masuk ke materi inti.`
                 },
                 {
                     no: 'SLIDE 3',
-                    judul: 'Tujuan Pembelajaran & Alur Aktivitas',
-                    layar: [`Tujuan: ${d.tp}`, `Model: ${d.model}`, `Karakter P5: ${d.profilP5.join(', ')}`],
-                    visual: `Bagan alur langkah belajar dari awal hingga penutup dengan ikon yang mudah dipahami.`,
-                    catatan: `Sampaikan target kompetensi yang akan dicapai siswa pada akhir pertemuan hari ini.`
-                },
-                {
-                    no: 'SLIDE 4',
-                    judul: 'Peta Konsep & Ruang Lingkup Materi',
-                    layar: [`Topik Utama: ${d.topik}`, `Komponen Dasar & Prinsip Kerja`, `Keterkaitan antar sub-konsep utama.`],
-                    visual: `Diagram Peta Konsep (Mind Map) bercabang 3–4 poin kunci dengan warna pembeda.`,
-                    catatan: `Gunakan peta konsep ini sebagai gambaran besar agar siswa tidak kehilangan arah saat mendalami detail.`
-                },
-                {
-                    no: 'SLIDE 5',
-                    judul: `Materi Inti 1: Konsep Dasar ${d.topik}`,
-                    layar: [`Definisi dan prinsip fundamental ${d.topik}.`, `Komponen utama penyusun sistem/konsep.`, `Contoh aplikasi dasar di sekitar kita.`],
-                    visual: `Infografis berlabel jelas dengan sorotan pada kata kunci penting (maksimal 35 kata per slide).`,
-                    catatan: `Jelaskan dengan analogi sederhana yang dekat dengan keseharian siswa SMA.`
-                },
-                {
-                    no: 'SLIDE 6',
-                    judul: `Materi Inti 2: Analisis & Penerapan Lanjutan`,
-                    layar: [`Mekanisme kerja dan analisis mendalam ${d.topik}.`, `Faktor pendukung dan faktor penghambat.`, `Studi perbandingan kasus nyata.`],
-                    visual: `Diagram alur proses bertahap atau grafik perbandingan data.`,
-                    catatan: `Lakukan pengecekan pemahaman cepat sebelum membagi siswa ke dalam kelompok diskusi.`
-                },
-                {
-                    no: 'SLIDE 7',
-                    judul: 'Tantangan Kelompok & Panduan LKPD',
-                    layar: [`Instruksi pengerjaan studi kasus pada LKPD.`, `Pembagian peran kelompok & waktu diskusi (25 menit).`, `Kriteria presentasi terbaik.`],
-                    visual: `Kartu instruksi terstruktur dilengkapi timer hitung mundur (countdown) di layar.`,
-                    catatan: `Kelilingi setiap kelompok untuk memastikan diskusi berjalan produktif dan merata.`
-                },
-                {
-                    no: 'SLIDE 8',
-                    judul: 'Kesimpulan, Refleksi & Asesmen Akhir',
-                    layar: [`3 Poin Inti Pembelajaran Hari Ini.`, `Refleksi 3-2-1 Siswa.`, `Info kuis evaluasi & materi pertemuan berikutnya.`],
-                    visual: `Kotak rangkuman akhir dengan ikon centang hijau dan kutipan motivasi belajar.`,
-                    catatan: `Tutup sesi dengan memberikan apresiasi atas keaktifan dan karya seluruh kelompok.`
+                    judul: 'Tujuan Pembelajaran & Peta Sub-Materi',
+                    layar: [
+                        `Fokus Sub-Materi: ${subs.join(' • ')}`,
+                        `Model Belajar: ${d.model}`,
+                        `Karakter P5: ${d.profilP5.join(', ')}`
+                    ],
+                    visual: `Peta Konsep (Mind Map) bercabang ${subs.length} node sesuai sub-materi hari ini.`,
+                    catatan: `Tunjukkan peta konsep agar siswa memahami alur keterkaitan antar sub-materi.`
                 }
             ];
+
+            // Bangun slide materi inti secara spesifik untuk setiap sub-topik yang diekstrak!
+            subs.forEach((st, idx) => {
+                slides.push({
+                    no: `SLIDE ${slides.length + 1}`,
+                    judul: `Pendalaman Sub-Materi ${idx + 1}: ${st}`,
+                    layar: [
+                        `Definisi, prinsip dasar, dan karakteristik utama ${st}.`,
+                        `Hubungan ${st} dengan konsep besar ${d.parsedTopic.judulUtama}.`,
+                        `Contoh penerapan & kesalahan umum yang harus dihindari.`
+                    ],
+                    visual: `Diagram/infografis berlabel jelas khusus membedah ${st} (maksimal 35 kata di layar).`,
+                    catatan: `Berikan penekanan pada kata kunci ${st} dan ajukan 1 pertanyaan cek pemahaman singkat.`
+                });
+            });
+
+            // Tambahkan slide Panduan LKPD & Refleksi Penutup
+            slides.push({
+                no: `SLIDE ${slides.length + 1}`,
+                judul: 'Tantangan Kelompok & Panduan LKPD',
+                layar: [
+                    `Instruksi penyelidikan ${subs.length} sub-materi pada LKPD.`,
+                    `Pembagian peran anggota kelompok & timer diskusi (25 menit).`,
+                    `Rubrik penilaian presentasi kelompok.`
+                ],
+                visual: `Kartu instruksi terstruktur dilengkapi penghitung waktu mundur (countdown timer).`,
+                catatan: `Kelilingi setiap kelompok untuk melakukan pendampingan diferensiasi proses.`
+            });
+
+            slides.push({
+                no: `SLIDE ${slides.length + 1}`,
+                judul: 'Rangkuman, Refleksi & Evaluasi Akhir',
+                layar: [
+                    `Simpulan inti dari ${subs.join(', ')}.`,
+                    `Refleksi 3-2-1: 3 hal dipahami, 2 hal menarik, 1 pertanyaan lanjutan.`,
+                    `Info kuis evaluasi & materi pertemuan berikutnya.`
+                ],
+                visual: `Kotak rangkuman akhir dengan ikon centang hijau dan kutipan motivasi belajar.`,
+                catatan: `Berikan apresiasi atas keaktifan seluruh kelompok dan tutup dengan doa.`
+            });
 
             const cardsHtml = slides.map(s => `
                 <div class="slide-card" style="border:1px solid #cbd5e1; border-radius:8px; padding:10px 12px; margin-bottom:10px; background:#ffffff;">
@@ -1436,7 +1677,7 @@
                     <table style="margin:0; border:none;">
                         <tr>
                             <td style="width:54%; border:none; padding:2px 8px 2px 0;">
-                                <strong>Poin Materi Inti di Slide:</strong>
+                                <strong>Poin Tampilan Slide:</strong>
                                 <ul style="margin-bottom:0;">
                                     ${s.layar.map(item => `<li>${escapeHtml(item)}</li>`).join('')}
                                 </ul>
@@ -1455,29 +1696,86 @@
                 <h1>MEDIA AJAR, BAHAN TAYANG & ICE BREAKING</h1>
                 <div class="doc-subtitle">${escapeHtml(d.mapel.toUpperCase())} &bull; ${escapeHtml(d.topik.toUpperCase())} &bull; ${escapeHtml(d.fase.toUpperCase())}</div>
 
-                <h2>A. RANCANGAN BAHAN TAYANG PRESENTASI (8 SLIDE)</h2>
+                <h2>A. RANCANGAN BAHAN TAYANG PRESENTASI (${slides.length} SLIDE TERSTRUKTUR)</h2>
                 ${cardsHtml}
 
                 <h2>B. KARTU KHUSUS ICE BREAKING PEMBELAJARAN</h2>
                 <div class="slide-card" style="border:1.5px solid #10b981; border-radius:8px; padding:12px 14px; background:#ecfdf5;">
                     <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #a7f3d0; padding-bottom:6px; margin-bottom:8px;">
-                        <span style="background:#059669; color:#fff; font-weight:700; font-size:8.5pt; padding:2px 10px; border-radius:4px;">ICE BREAKING INTERAKTIF</span>
-                        <strong style="font-size:10.5pt; color:#064e3b;">"Tebak Fakta / Mitos & Estafet Kata Kunci ${escapeHtml(d.topik)}"</strong>
+                        <span style="background:#059669; color:#fff; font-weight:700; font-size:8.5pt; padding:2px 10px; border-radius:4px;">ICE BREAKING INTERAKTIF (5 MENIT)</span>
+                        <strong style="font-size:10.5pt; color:#064e3b;">"Tebak Fakta / Mitos & Estafet Sub-Konsep ${escapeHtml(d.parsedTopic.judulUtama)}"</strong>
                     </div>
-                    <p style="margin-bottom:6px;"><strong>🎯 Tujuan & Waktu:</strong> Mengembalikan fokus konsentrasi siswa di tengah jam pelajaran serta memperkuat ingatan istilah kunci (Durasi: 5 Menit).</p>
                     <ol style="margin-bottom:0;">
-                        <li><strong>Babak 1 — Cepat Tanggap Fakta/Mitos (2 Menit):</strong> Guru membacakan 3 pernyataan singkat terkait <strong>${escapeHtml(d.topik)}</strong>. Siswa mengangkat tangan kanan jika yakin pernyataan tersebut <em>Fakta</em>, atau mengangkat tangan kiri jika <em>Mitos</em>.</li>
-                        <li><strong>Babak 2 — Estafet Kata Kunci (3 Menit):</strong> Siswa yang terpilih menyebutkan 1 istilah penting dalam <strong>${escapeHtml(d.topik)}</strong>, lalu menunjuk teman lain secara acak untuk merangkai definisi singkatnya dalam 1 kalimat padat.</li>
+                        <li><strong>Babak 1 — Cepat Tanggap Fakta/Mitos (2 Menit):</strong> Guru membacakan 3 pernyataan singkat seputar <em>${subs.map(escapeHtml).join(', ')}</em>. Siswa mengangkat tangan kanan jika yakin pernyataan tersebut <em>Fakta</em>, atau tangan kiri jika <em>Mitos</em>.</li>
+                        <li><strong>Babak 2 — Estafet Istilah Kunci (3 Menit):</strong> Siswa terpilih menyebutkan 1 kata kunci dari sub-materi hari ini, lalu menunjuk teman lain secara acak untuk merangkai contoh penerapannya dalam 1 kalimat singkat.</li>
                     </ol>
                 </div>
             `;
         }
 
+        // ==================== DOKUMEN 4: KISI-KISI & SOAL BERTINGKAT (C2 – C5) ====================
         function buildSoalHTML(d) {
+            const konteks = getKonteksPayload(d);
+            const subs = d.parsedTopic.subTopik;
             const jmlPg = d.jmlPg;
             const jmlUraian = d.jmlUraian;
             const letters = ['A', 'B', 'C', 'D', 'E'];
-            const levels = ['LOTS (C2)', 'MOTS (C3)', 'HOTS (C4)', 'HOTS (C5)', 'HOTS (C4)'];
+
+            // Variasi Level Kognitif bertingkat C2 -> C5
+            const pgProfiles = [
+                {
+                    level: 'C2 - Pemahaman',
+                    makeIndikator: (sub) => `Disajikan pernyataan konseptual, peserta didik dapat membedakan karakteristik utama ${sub} dengan tepat.`,
+                    makeStem: (sub, altSub) => `Perhatikan kajian <strong>${escapeHtml(d.parsedTopic.judulUtama)}</strong> dalam mata pelajaran ${escapeHtml(d.mapel)}. Pernyataan yang paling tepat membedakan prinsip dasar <strong>${escapeHtml(sub)}</strong> dibandingkan dengan <em>${escapeHtml(altSub)}</em> adalah ....`,
+                    makeOpts: (sub) => [
+                        `Menjelaskan mekanisme kerja ${escapeHtml(sub)} secara terukur berdasarkan hubungan antar variabel utamanya`,
+                        `Mengabaikan seluruh syarat batas sistem karena dianggap tidak memengaruhi hasil akhir pengamatan`,
+                        `Menyamakan seluruh gejala tanpa memperhatikan faktor pembeda utama pada ${escapeHtml(sub)}`,
+                        `Menerapkan prosedur acak tanpa verifikasi prinsip dasar ${escapeHtml(d.mapel)}`,
+                        `Membatasi analisis hanya pada asumsi subjektif tanpa bukti empiris`
+                    ],
+                    makePembahasan: (sub) => `Prinsip fundamental ${sub} berfokus pada hubungan terukur antar variabel utama dan syarat batas sistemnya.`
+                },
+                {
+                    level: 'C3 - Penerapan',
+                    makeIndikator: (sub) => `Disajikan skenario penerapan, peserta didik dapat menentukan langkah penyelesaian yang tepat berdasarkan prinsip ${sub}.`,
+                    makeStem: (sub) => `${konteks.soalKonteksPrefix} Apabila terjadi kesalahan prosedur pada tahap awal pengamatan <strong>${escapeHtml(sub)}</strong>, langkah korektif yang paling tepat diterapkan sesuai kaidah ${escapeHtml(d.mapel)} adalah ....`,
+                    makeOpts: (sub) => [
+                        `Melakukan kalibrasi ulang variabel utama pada ${escapeHtml(sub)} dan memverifikasi kesesuaiannya dengan prinsip dasar`,
+                        `Melanjutkan pencatatan data tanpa mengoreksi variabel yang menyimpang sejak awal`,
+                        `Menghapus seluruh variabel kontrol agar perhitungan menjadi lebih singkat`,
+                        `Mengubah kesimpulan akhir agar sesuai dengan dugaan awal meskipun data berbeda`,
+                        `Menghentikan seluruh proses analisis tanpa melakukan pengujian ulang`
+                    ],
+                    makePembahasan: (sub) => `Dalam penerapan konsep ${sub}, validitas hasil bergantung pada ketepatan variabel utama dan kesesuaian langkah dengan kaidah ilmiah.`
+                },
+                {
+                    level: 'C4 - Analisis',
+                    makeIndikator: (sub) => `Disajikan ilustrasi kasus/anomali data terkait ${sub}, peserta didik dapat menganalisis penyebab utama secara logis.`,
+                    makeStem: (sub, altSub) => `Dalam suatu studi kasus mengenai <strong>${escapeHtml(sub)}</strong>, hasil akhir yang diperoleh menunjukkan penyimpangan signifikan dari prediksi teoretis. Berdasarkan analisis hubungan antara <em>${escapeHtml(sub)}</em> dan <em>${escapeHtml(altSub)}</em>, faktor penyebab yang paling logis adalah ....`,
+                    makeOpts: (sub, altSub) => [
+                        `Adanya interaksi variabel tambahan pada ${escapeHtml(sub)} yang memengaruhi keseimbangan sistem ${escapeHtml(altSub)}`,
+                        `Tidak adanya keterkaitan sama sekali antara variabel bebas dan variabel terikat dalam sistem`,
+                        `Prinsip dasar ${escapeHtml(d.mapel)} hanya berlaku pada kondisi ideal dan tidak dapat dianalisis`,
+                        `Pengaruh faktor eksternal selalu bernilai nol pada setiap kondisi pengamatan`,
+                        `Kesalahan dalam menentukan judul topik penelitian pada laporan akhir`
+                    ],
+                    makePembahasan: (sub, altSub) => `Analisis C4 menuntut identifikasi interaksi variabel antara ${sub} dan ${altSub} yang menyebabkan perubahan keluaran sistem.`
+                },
+                {
+                    level: 'C5 - Evaluasi',
+                    makeIndikator: (sub) => `Disajikan beberapa alternatif solusi pada permasalahan ${sub}, peserta didik dapat mengevaluasi strategi yang paling efektif.`,
+                    makeStem: (sub) => `${konteks.soalKonteksPrefix} Berdasarkan evaluasi terhadap berbagai alternatif pemecahan masalah terkait <strong>${escapeHtml(sub)}</strong>, strategi yang paling efektif, efisien, dan berkelanjutan adalah ....`,
+                    makeOpts: (sub) => [
+                        `Mengintegrasikan prinsip ${escapeHtml(sub)} berbasis data empiris dengan mempertimbangkan efisiensi serta dampak lingkungan`,
+                        `Memilih solusi tercepat tanpa memperhitungkan risiko jangka panjang maupun akurasi konsep`,
+                        `Menerapkan metode konvensional tanpa melakukan evaluasi terhadap efektivitas hasilnya`,
+                        `Mengandalkan satu sudut pandang tunggal tanpa membandingkan alternatif solusi lainnya`,
+                        `Menunda pengambilan keputusan hingga seluruh faktor dinamis berhenti berubah`
+                    ],
+                    makePembahasan: (sub) => `Pada level evaluasi (C5), solusi terbaik harus memadukan ketepatan prinsip ${sub}, efisiensi, dan keberlanjutan dampak.`
+                }
+            ];
 
             let kisiRows = '';
             let pgHtml = '';
@@ -1485,46 +1783,31 @@
             let kunciRows = '';
 
             for (let i = 1; i <= jmlPg; i++) {
-                const lvl = levels[(i - 1) % levels.length];
-                const ans = letters[(i - 1) % letters.length];
-                const indikator = i === 1 ? `Disajikan pernyataan konseptual, peserta didik dapat mengidentifikasi prinsip dasar ${d.topik} dengan tepat.` :
-                                  i === 2 ? `Disajikan ilustrasi kasus pada ${d.topik}, peserta didik dapat menentukan faktor utama yang memengaruhi sistem.` :
-                                  i === 3 ? `Disajikan data pengamatan terkait ${d.topik}, peserta didik dapat menganalisis hubungan sebab-akibat secara logis.` :
-                                  `Disajikan permasalahan kontekstual ke-${i}, peserta didik dapat mengevaluasi solusi terbaik berdasarkan konsep ${d.topik}.`;
+                const sub = subs[(i - 1) % subs.length];
+                const altSub = subs[i % subs.length];
+                const prof = pgProfiles[(i - 1) % pgProfiles.length];
+                const ansIdx = (i * 2) % letters.length; // Acak posisi kunci jawaban A-E secara deterministik
+                const ansLetter = letters[ansIdx];
 
                 kisiRows += `
                     <tr>
                         <td style="text-align:center;">${i}</td>
-                        <td>${escapeHtml(d.tp)}</td>
-                        <td>${escapeHtml(d.topik)}</td>
-                        <td>${escapeHtml(indikator)}</td>
-                        <td style="text-align:center;">${lvl}</td>
+                        <td>${escapeHtml(sub)}</td>
+                        <td>${escapeHtml(prof.makeIndikator(sub))}</td>
+                        <td style="text-align:center;"><strong>${prof.level}</strong></td>
                         <td style="text-align:center;">PG (${i})</td>
                     </tr>
                 `;
 
-                const stem = i === 1 ? `Perhatikan konsep dasar <strong>${escapeHtml(d.topik)}</strong> dalam mata pelajaran ${escapeHtml(d.mapel)}. Pernyataan yang paling tepat menggambarkan prinsip utama dari materi tersebut adalah ....` :
-                             i === 2 ? `Dalam penerapan <strong>${escapeHtml(d.topik)}</strong> di kehidupan nyata, apabila salah satu variabel utama mengalami perubahan signifikan, maka dampak langsung yang terjadi adalah ....` :
-                             i === 3 ? `Seorang peneliti mengamati fenomena yang berkaitan erat dengan <strong>${escapeHtml(d.topik)}</strong>. Berdasarkan pendekatan analisis ilmiah, langkah pertama yang paling tepat dilakukan adalah ....` :
-                             `Berdasarkan evaluasi terhadap studi kasus ke-${i} mengenai <strong>${escapeHtml(d.topik)}</strong>, strategi solutif yang paling efektif dan berkelanjutan adalah ....`;
-
-                const baseOpts = [
-                    `Menganalisis keterkaitan antar komponen utama pada ${escapeHtml(d.topik)} secara sistematis dan terukur`,
-                    `Mengabaikan variabel lingkungan sekitar karena dianggap tidak memengaruhi struktur inti`,
-                    `Menerapkan langkah penyelesaian secara acak tanpa verifikasi prinsip dasar ${escapeHtml(d.mapel)}`,
-                    `Membatasi pengamatan hanya pada satu indikator tanpa membandingkan data empiris`,
-                    `Menunda pengambilan keputusan hingga seluruh variabel eksternal dihilangkan sepenuhnya`
-                ];
-
-                const correctIdx = (i - 1) % letters.length;
-                const opts = [...baseOpts];
-                const tmp = opts[0];
-                opts[0] = opts[correctIdx];
-                opts[correctIdx] = tmp;
+                const rawOpts = prof.makeOpts(sub, altSub);
+                const opts = [...rawOpts];
+                const correctText = opts[0];
+                opts[0] = opts[ansIdx];
+                opts[ansIdx] = correctText;
 
                 pgHtml += `
                     <div style="margin-bottom:12px;">
-                        <p style="margin-bottom:4px;"><strong>${i}.</strong> ${stem}</p>
+                        <p style="margin-bottom:4px;"><strong>${i}.</strong> <span style="font-size:8.5pt; color:#4338ca; font-weight:700;">[${prof.level}]</span> ${prof.makeStem(sub, altSub)}</p>
                         <div style="margin-left:18px;">
                             ${opts.map((optText, idx) => `<div>${letters[idx]}. ${optText}</div>`).join('')}
                         </div>
@@ -1535,35 +1818,45 @@
                     <tr>
                         <td style="text-align:center;">${i}</td>
                         <td style="text-align:center;">PG</td>
-                        <td><strong>Kunci: ${ans}</strong> — ${opts[correctIdx]}</td>
+                        <td><strong>Kunci: ${ansLetter}</strong> &mdash; ${escapeHtml(prof.makePembahasan(sub))}</td>
                         <td style="text-align:center;">1</td>
                     </tr>
                 `;
             }
 
+            // Generator Soal Uraian HOTS (C4 & C5) dengan Rubrik Penskoran Bertingkat (Skor 1 - 4)
+            const uraianProfiles = [
+                {
+                    level: 'C4 - Analisis',
+                    makeIndikator: (sub, altSub) => `Disajikan studi kasus kontekstual, peserta didik mampu menganalisis keterkaitan antara ${sub} dan ${altSub} disertai contoh nyata.`,
+                    makeQuestion: (sub, altSub) => `${konteks.soalKonteksPrefix} Analisislah secara sistematis bagaimana prinsip <strong>${escapeHtml(sub)}</strong> saling berkaitan dengan <strong>${escapeHtml(altSub)}</strong> dalam fenomena tersebut, serta berikan minimal 2 contoh penerapannya!`
+                },
+                {
+                    level: 'C5 - Evaluasi',
+                    makeIndikator: (sub) => `Disajikan permasalahan nyata terkait ${sub}, peserta didik mampu mengevaluasi dampak dan merumuskan solusi berbasis konsep ${d.mapel}.`,
+                    makeQuestion: (sub) => `Evaluasilah risiko atau permasalahan yang dapat terjadi apabila prinsip dalam <strong>${escapeHtml(sub)}</strong> diabaikan pada kondisi nyata! Rumuskan 2 langkah solusi terukur berdasarkan konsep ${escapeHtml(d.mapel)}!`
+                }
+            ];
+
             for (let j = 1; j <= jmlUraian; j++) {
                 const no = jmlPg + j;
-                const lvl = j % 2 === 1 ? 'HOTS (C4)' : 'HOTS (C5)';
-                const indikator = `Disajikan studi kasus nyata tentang ${d.topik}, peserta didik mampu menguraikan analisis dan solusi tertulis secara kritis (butir ${j}).`;
+                const sub = subs[(j - 1) % subs.length];
+                const altSub = subs[j % subs.length];
+                const uProf = uraianProfiles[(j - 1) % uraianProfiles.length];
 
                 kisiRows += `
                     <tr>
                         <td style="text-align:center;">${no}</td>
-                        <td>${escapeHtml(d.tp)}</td>
-                        <td>${escapeHtml(d.topik)}</td>
-                        <td>${escapeHtml(indikator)}</td>
-                        <td style="text-align:center;">${lvl}</td>
+                        <td>${escapeHtml(sub)}</td>
+                        <td>${escapeHtml(uProf.makeIndikator(sub, altSub))}</td>
+                        <td style="text-align:center;"><strong>${uProf.level}</strong></td>
                         <td style="text-align:center;">Uraian (${no})</td>
                     </tr>
                 `;
 
-                const qText = j === 1 ? `Uraikan secara sistematis keterkaitan antara konsep <strong>${escapeHtml(d.topik)}</strong> dengan penerapannya dalam kehidupan sehari-hari, disertai minimal 2 contoh nyata!` :
-                              j === 2 ? `Analisislah permasalahan yang dapat muncul apabila prinsip dalam <strong>${escapeHtml(d.topik)}</strong> tidak diterapkan dengan tepat, lalu rumuskan langkah-langkah solusinya!` :
-                                        `Evaluasilah efektivitas penerapan konsep <strong>${escapeHtml(d.topik)}</strong> (kajian ke-${j}) pada lingkungan sekitar Anda dan berikan argumen ilmiah yang mendukung pendapat Anda!`;
-
                 uraianHtml += `
                     <div style="margin-bottom:12px;">
-                        <p style="margin-bottom:4px;"><strong>${no}.</strong> ${qText}</p>
+                        <p style="margin-bottom:4px;"><strong>${no}.</strong> <span style="font-size:8.5pt; color:#059669; font-weight:700;">[${uProf.level}]</span> ${uProf.makeQuestion(sub, altSub)}</p>
                     </div>
                 `;
 
@@ -1572,34 +1865,34 @@
                         <td style="text-align:center;">${no}</td>
                         <td style="text-align:center;">Uraian</td>
                         <td>
-                            <strong>Pedoman Jawaban & Pembahasan:</strong><br>
-                            &bull; Menjelaskan konsep dasar ${escapeHtml(d.topik)} secara runtut dan tepat (Skor 2)<br>
-                            &bull; Menganalisis hubungan sebab-akibat secara logis dan kritis (Skor 2)<br>
-                            &bull; Memberikan contoh/solusi kontekstual yang relevan (Skor 1)
+                            <strong>Rubrik Penskoran Bertingkat (Skor 1–4) &mdash; Fokus: ${escapeHtml(sub)}</strong><br>
+                            &bull; <strong>Skor 4 (Sangat Baik):</strong> Menjelaskan konsep ${escapeHtml(sub)} secara tepat, analisis hubungan variabel logis/mendalam, dan memberikan contoh/solusi kontekstual lengkap.<br>
+                            &bull; <strong>Skor 3 (Baik):</strong> Konsep benar dan analisis cukup runtut, namun contoh/solusi pendukung kurang rinci.<br>
+                            &bull; <strong>Skor 2 (Cukup):</strong> Hanya menyebutkan definisi dasar ${escapeHtml(sub)} tanpa analisis hubungan sebab-akibat.<br>
+                            &bull; <strong>Skor 1 (Perlu Bimbingan):</strong> Jawaban kurang relevan atau hanya menyalin ulang potongan soal.
                         </td>
-                        <td style="text-align:center;">5</td>
+                        <td style="text-align:center;">4</td>
                     </tr>
                 `;
             }
 
             const totalSoal = jmlPg + jmlUraian;
-            const totalSkor = (jmlPg * 1) + (jmlUraian * 5);
+            const totalSkor = (jmlPg * 1) + (jmlUraian * 4);
 
             return `
                 ${renderKopSekolah(d)}
-                <h1>KISI-KISI, NASKAH SOAL & PEDOMAN PENSKORAN</h1>
+                <h1>KISI-KISI, NASKAH SOAL & RUBRIK PENSKORAN</h1>
                 <div class="doc-subtitle">${escapeHtml(d.mapel.toUpperCase())} &bull; ${escapeHtml(d.fase.toUpperCase())} &bull; SEMESTER ${escapeHtml(d.semester.toUpperCase())}</div>
 
-                <h2>A. KISI-KISI PENULISAN SOAL ASESMEN</h2>
+                <h2>A. KISI-KISI PENULISAN SOAL BERTINGKAT (C2 – C5)</h2>
                 <table>
                     <thead>
                         <tr>
                             <th style="width:5%; text-align:center;">No</th>
-                            <th style="width:24%;">Tujuan Pembelajaran</th>
-                            <th style="width:17%;">Materi</th>
-                            <th style="width:31%;">Indikator Soal</th>
-                            <th style="width:11%; text-align:center;">Level Kognitif</th>
-                            <th style="width:12%; text-align:center;">Bentuk & No.</th>
+                            <th style="width:22%;">Sub-Materi</th>
+                            <th style="width:45%;">Indikator Soal</th>
+                            <th style="width:15%; text-align:center;">Level Kognitif</th>
+                            <th style="width:13%; text-align:center;">Bentuk &amp; No.</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -1609,22 +1902,22 @@
 
                 <h2>B. NASKAH SOAL EVALUASI (${totalSoal} BUTIR SOAL)</h2>
                 <div style="background:#f8fafc; border:1px solid #cbd5e1; padding:10px; border-radius:6px; margin-bottom:12px;">
-                    <strong>Petunjuk Umum:</strong> Tulislah Nama Lengkap, Kelas, dan Nomor Absen pada lembar jawaban. Bacalah setiap soal dengan teliti sebelum menjawab.
+                    <strong>Petunjuk Pengerjaan:</strong> Tulislah Nama Lengkap, Kelas, dan Nomor Absen pada lembar jawaban. Bacalah setiap stimulus dan pertanyaan dengan cermat sebelum menjawab.
                 </div>
 
                 <h3>I. Soal Pilihan Ganda (Opsi A–E)</h3>
                 ${pgHtml}
 
-                <h3>II. Soal Uraian (HOTS)</h3>
+                <h3>II. Soal Uraian (HOTS C4–C5)</h3>
                 ${uraianHtml}
 
-                <h2>C. KUNCI JAWABAN & PEDOMAN PENSKORAN</h2>
+                <h2>C. KUNCI JAWABAN, PEMBAHASAN & RUBRIK PENSKORAN BERTINGKAT</h2>
                 <table>
                     <thead>
                         <tr>
                             <th style="width:7%; text-align:center;">No</th>
                             <th style="width:12%; text-align:center;">Bentuk</th>
-                            <th>Kunci Jawaban, Pembahasan & Kriteria Penskoran</th>
+                            <th>Kunci Jawaban, Pembahasan Singkat &amp; Rubrik Skor (1–4)</th>
                             <th style="width:12%; text-align:center;">Skor Maks</th>
                         </tr>
                     </thead>
@@ -1644,6 +1937,15 @@
             `;
         }
 
+        function buildAllLocalTemplates() {
+            const d = getFormData();
+            renderSubMateriChips(d.parsedTopic);
+            docsStore.modul = buildModulHTML(d);
+            docsStore.lkpd = buildLkpdHTML(d);
+            docsStore.media = buildMediaHTML(d);
+            docsStore.soal = buildSoalHTML(d);
+        }
+
         // ==================== TAB NAVIGATION ====================
         function switchTab(tab) {
             if (isEditMode && currentTab !== 'semua') {
@@ -1656,12 +1958,12 @@
                 const btn = document.getElementById(`tab-${t}`);
                 if (t === tab) {
                     btn.className = t === 'semua'
-                        ? 'tab-btn col-span-2 sm:col-span-1 flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition bg-emerald-600 text-white shadow-sm'
-                        : 'tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition bg-indigo-600 text-white shadow-sm';
+                        ? 'tab-btn col-span-2 sm:col-span-1 flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition bg-emerald-600 text-white shadow-sm'
+                        : 'tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition bg-indigo-600 text-white shadow-sm';
                 } else {
                     btn.className = t === 'semua'
-                        ? 'tab-btn col-span-2 sm:col-span-1 flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100 border border-emerald-200/70'
-                        : 'tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100';
+                        ? 'tab-btn col-span-2 sm:col-span-1 flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100 border border-emerald-200/70'
+                        : 'tab-btn flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition text-slate-600 hover:bg-slate-100';
                 }
             });
 
@@ -1685,35 +1987,38 @@
             }
         }
 
-        // ==================== GEMINI AI INTEGRATION (gemini-3.5-flash-lite & fallback gemini-3.5-flash) ====================
+        // ==================== GEMINI AI INTEGRATION (gemini-3.5-flash-lite -> fallback gemini-3.5-flash) ====================
         async function callGeminiStructuredJSON(d) {
             const candidateModels = ['gemini-3.5-flash-lite', 'gemini-3.5-flash'];
             let lastError = '';
+            const konteksInfo = d.useKonteksLokal
+                ? 'WAJIB menyertakan studi kasus kontekstual Kabupaten Kuningan, ekosistem kaki Gunung Ciremai, UMKM Kuningan, atau lingkungan SMA Negeri 1 Cidahu pada pemantik, LKPD, dan soal HOTS.'
+                : 'Gunakan konteks nasional/universal yang natural dan relevan dengan keilmuan.';
 
-            const prompt = `Buatkan perangkat pembelajaran Kurikulum Merdeka lengkap dalam format JSON murni (tanpa markdown code block) untuk:
+            const prompt = `Buatkan perangkat pembelajaran Kurikulum Merdeka lengkap dalam format JSON murni untuk:
 - Satuan Pendidikan: ${d.sekolah}
-- Mata Pelajaran: ${d.mapel}
+- Mata Pelajaran: ${d.mapel} (Rumpun: ${d.cpData.rumpun})
 - Fase & Kelas: ${d.fase}
-- Semester / Tahun Pelajaran: ${d.semester} / ${d.tahun}
+- Semester / Tahun Ajaran: ${d.semester} / ${d.tahun}
 - Alokasi Waktu: ${d.waktu}
 - Model Pembelajaran: ${d.model}
-- Dimensi Profil Pelajar Pancasila: ${d.profilP5.join(', ')}
-- Materi Pokok / Topik: ${d.topik}
-- Tujuan Pembelajaran: ${d.tp}
-- Jumlah Soal Pilihan Ganda (5 opsi A-E): ${d.jmlPg} butir
-- Jumlah Soal Uraian (HOTS): ${d.jmlUraian} butir
+- Materi Pokok & Sub-Materi: ${d.topik} (Sub-topik: ${d.parsedTopic.subTopik.join(', ')})
+- Capaian Pembelajaran: ${d.cpResmi}
+- Konteks: ${konteksInfo}
+- Jumlah Soal PG (5 opsi A-E): ${d.jmlPg} butir (sebar merata ke sub-materi dengan level C2, C3, C4, C5)
+- Jumlah Soal Uraian (HOTS C4-C5): ${d.jmlUraian} butir
 
 Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
 {
-  "kompetensiAwal": "string",
+  "diagnostikAwal": ["pertanyaan 1", "pertanyaan 2", "pertanyaan 3"],
   "pemahamanBermakna": "string",
   "pertanyaanPemantik": ["string", "string"],
   "sintaksKegiatan": [
     {"fase": "nama fase sesuai sintaks ${d.model}", "deskripsi": "kegiatan guru dan siswa secara rinci"}
   ],
-  "stimulusLkpd": "wacana studi kasus nyata yang menantang dan relevan dengan topik",
+  "stimulusLkpd": "wacana studi kasus nyata yang menantang",
   "aktivitasLkpd": [
-    {"tahap": "string", "instruksi": "string"}
+    {"subMateri": "string", "instruksi": "string"}
   ],
   "pertanyaanLkpd": ["string", "string", "string"],
   "slides": [
@@ -1721,13 +2026,13 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
   ],
   "iceBreaking": {
     "judul": "string",
-    "durasi": "5 Menit",
     "langkah": ["string", "string"]
   },
   "soalPg": [
     {
+      "subMateri": "string",
       "indikator": "string",
-      "level": "LOTS (C2) / MOTS (C3) / HOTS (C4)",
+      "level": "C2 - Pemahaman / C3 - Penerapan / C4 - Analisis / C5 - Evaluasi",
       "pertanyaan": "string",
       "opsi": ["opsi A", "opsi B", "opsi C", "opsi D", "opsi E"],
       "kunci": "A/B/C/D/E",
@@ -1736,10 +2041,11 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
   ],
   "soalUraian": [
     {
+      "subMateri": "string",
       "indikator": "string",
-      "level": "HOTS (C4) / HOTS (C5)",
+      "level": "C4 - Analisis / C5 - Evaluasi",
       "pertanyaan": "string",
-      "pedomanJawaban": "poin-poin jawaban lengkap dengan rincian skor maksimal 5"
+      "rubrikSkor": "rincian rubrik skor 4, skor 3, skor 2, skor 1"
     }
   ]
 }`;
@@ -1748,7 +2054,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 try {
                     const loadingSub = document.getElementById('loadingSub');
                     if (loadingSub) {
-                        loadingSub.textContent = `Menghubungkan ke ${modelName} untuk menyusun Modul, LKPD, Media & Soal...`;
+                        loadingSub.textContent = `Menghubungkan ke ${modelName} untuk menyusun Modul, LKPD, Media & Soal C2–C5...`;
                     }
 
                     const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${geminiApiKey}`, {
@@ -1779,8 +2085,11 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
         }
 
         function renderDocsFromAIJson(d, ai) {
-            // 1. MODUL AJAR
-            const p5Items = d.profilP5.map(p => `<li><strong>${escapeHtml(p)}:</strong> Diintegrasikan secara aktif selama diskusi, penyelidikan, dan penyajian karya.</li>`).join('');
+            renderSubMateriChips(d.parsedTopic);
+            const konteks = getKonteksPayload(d);
+            const p5Items = d.profilP5.map(p => `<li><strong>${escapeHtml(p)}:</strong> Diintegrasikan secara nyata dalam kolaborasi kelompok, analisis berbasis bukti, dan penyajian karya.</li>`).join('');
+            const tpItems = d.tpOperasional.map(tp => `<li>${tp}</li>`).join('');
+            const diagItems = (ai.diagnostikAwal || []).map(q => `<li>${escapeHtml(q)}</li>`).join('');
             const pemantikItems = (ai.pertanyaanPemantik || []).map(q => `<li><em>"${escapeHtml(q)}"</em></li>`).join('');
             const sintaksRows = (ai.sintaksKegiatan || []).map(s => `
                 <tr>
@@ -1789,6 +2098,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 </tr>
             `).join('');
 
+            // 1. MODUL AJAR
             docsStore.modul = `
                 ${renderKopSekolah(d)}
                 <h1>MODUL AJAR KURIKULUM MERDEKA</h1>
@@ -1805,7 +2115,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                     <tr>
                         <th>Nama Penyusun</th>
                         <td>${escapeHtml(d.guru)}</td>
-                        <th>Semester / TP</th>
+                        <th>Semester / TA</th>
                         <td>${escapeHtml(d.semester)} / ${escapeHtml(d.tahun)}</td>
                     </tr>
                     <tr>
@@ -1821,35 +2131,62 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                         <td>${escapeHtml(d.model)}</td>
                     </tr>
                     <tr>
-                        <th>Materi Pokok / Topik</th>
-                        <td colspan="3"><strong>${escapeHtml(d.topik)}</strong></td>
+                        <th>Materi Pokok & Sub-Materi</th>
+                        <td colspan="3"><strong>${escapeHtml(d.topik)}</strong><br><span style="font-size:8.5pt; color:#475569;">Pendekatan Konteks: ${escapeHtml(konteks.labelMode)}</span></td>
                     </tr>
                 </table>
 
-                <h3>1. Kompetensi Awal</h3>
-                <p>${escapeHtml(ai.kompetensiAwal)}</p>
+                <h3>1. Kompetensi Awal & Asesmen Diagnostik Kesiapan Belajar</h3>
+                <p>Peserta didik telah memahami konsep dasar prasyarat mata pelajaran <strong>${escapeHtml(d.mapel)}</strong>. Pertanyaan asesmen diagnostik awal:</p>
+                <ol>${diagItems}</ol>
 
                 <h3>2. Profil Pelajar Pancasila</h3>
                 <ul>${p5Items}</ul>
 
-                <h3>3. Sarana, Prasarana, dan Target Peserta Didik</h3>
-                <ul>
-                    <li><strong>Sarana & Prasarana:</strong> Ruang kelas, LCD Proyektor / Smart TV, laptop, papan tulis, LKPD, dan koneksi internet.</li>
-                    <li><strong>Sumber Belajar:</strong> Buku Paket ${escapeHtml(d.mapel)} Kemendikbudristek (${escapeHtml(d.fase)}), media presentasi guru, dan sumber literasi digital.</li>
-                    <li><strong>Target Peserta Didik:</strong> Peserta didik reguler/tipikal dengan layanan diferensiasi konten, proses, dan produk.</li>
-                </ul>
+                <h3>3. Pemetaan Pembelajaran Berdiferensiasi</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width:20%;">Aspek Diferensiasi</th>
+                            <th style="width:27%;">Gaya Belajar Visual</th>
+                            <th style="width:27%;">Gaya Belajar Auditori</th>
+                            <th style="width:26%;">Gaya Belajar Kinestetik</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Diferensiasi Konten</strong></td>
+                            <td>Infografis, bagan alur, dan peta konsep <em>${escapeHtml(d.parsedTopic.judulUtama)}</em>.</td>
+                            <td>Penjelasan interaktif guru, diskusi kelompok, dan tanya jawab lisan.</td>
+                            <td>Simulasi langsung, pengamatan objek nyata, atau demonstrasi kasus.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diferensiasi Proses</strong></td>
+                            <td colspan="3">Pendampingan bertahap (<em>scaffolding</em>) bagi kelompok kesiapan awal dan tantangan HOTS lanjutan bagi kelompok mahir.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diferensiasi Produk</strong></td>
+                            <td>Poster infografis / peta konsep terstruktur.</td>
+                            <td>Presentasi lisan &amp; sesi tanya jawab interaktif.</td>
+                            <td>Laporan hasil uji/praktik atau peragaan solusi.</td>
+                        </tr>
+                    </tbody>
+                </table>
 
                 <h2>B. KOMPONEN INTI</h2>
-                <h3>1. Capaian / Tujuan Pembelajaran</h3>
-                <p>${escapeHtml(d.tp)}</p>
+                <h3>1. Elemen & Capaian Pembelajaran (CP) Resmi Kurikulum Merdeka</h3>
+                <p><strong>Elemen (${escapeHtml(d.cpData.elemen)}):</strong> ${escapeHtml(d.cpResmi)}</p>
 
-                <h3>2. Pemahaman Bermakna</h3>
+                <h3>2. Tujuan Pembelajaran Operasional (Taksonomi Bloom C2–C5)</h3>
+                <ol>${tpItems}</ol>
+
+                <h3>3. Pemahaman Bermakna</h3>
                 <p>${escapeHtml(ai.pemahamanBermakna)}</p>
 
-                <h3>3. Pertanyaan Pemantik</h3>
+                <h3>4. Pertanyaan Pemantik</h3>
                 <ol>${pemantikItems}</ol>
 
-                <h3>4. Langkah-Langkah Kegiatan Pembelajaran (${escapeHtml(d.model)})</h3>
+                <h3>5. Langkah-Langkah Kegiatan Pembelajaran (${escapeHtml(d.model)})</h3>
                 <table>
                     <thead>
                         <tr>
@@ -1863,7 +2200,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                             <td>
                                 <ul>
                                     <li>Guru membuka pembelajaran dengan salam, doa bersama, dan memeriksa kehadiran peserta didik.</li>
-                                    <li><strong>Apersepsi & Motivasi:</strong> Mengaitkan pengetahuan awal dengan topik <strong>${escapeHtml(d.topik)}</strong> serta menyampaikan tujuan dan alur asesmen.</li>
+                                    <li><strong>Apersepsi &amp; Diagnostik:</strong> Mengajukan pertanyaan diagnostik awal dan menyampaikan tujuan pembelajaran.</li>
                                 </ul>
                             </td>
                         </tr>
@@ -1873,7 +2210,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                             <td>
                                 <ul>
                                     <li>Peserta didik bersama guru menyimpulkan materi inti yang telah dipelajari.</li>
-                                    <li>Guru melaksanakan asesmen formatif singkat, refleksi bersama, dan menutup kelas dengan salam.</li>
+                                    <li>Guru melaksanakan kuis formatif singkat, refleksi bersama, dan menutup kelas dengan salam.</li>
                                 </ul>
                             </td>
                         </tr>
@@ -1882,43 +2219,28 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
 
                 <h2>C. ASESMEN, PENGAYAAN & REMEDIAL</h2>
                 <ul>
-                    <li><strong>Asesmen Diagnostik:</strong> Tanya jawab lisan pemetaan kesiapan belajar di awal sesi.</li>
-                    <li><strong>Asesmen Formatif:</strong> Observasi Profil Pelajar Pancasila selama diskusi kelompok dan penilaian kinerja LKPD.</li>
-                    <li><strong>Asesmen Sumatif:</strong> Tes tertulis (Pilihan Ganda & Uraian HOTS) sesuai kisi-kisi.</li>
-                    <li><strong>Pengayaan & Remedial:</strong> Pengayaan studi kasus lanjutan bagi siswa tuntas; bimbingan tutor sebaya dan latihan terstruktur bagi siswa yang memerlukan pendampingan.</li>
+                    <li><strong>Asesmen Diagnostik:</strong> Tanya jawab pemetaan kesiapan awal di pendahuluan.</li>
+                    <li><strong>Asesmen Formatif:</strong> Observasi Profil Pelajar Pancasila selama diskusi kelompok serta penilaian kinerja LKPD.</li>
+                    <li><strong>Asesmen Sumatif:</strong> Tes tertulis (Pilihan Ganda &amp; Uraian bertingkat C2–C5).</li>
+                    <li><strong>Pengayaan &amp; Remedial:</strong> Pengayaan studi kasus lanjutan bagi siswa tuntas; pendampingan tutor sebaya bagi siswa yang memerlukan bimbingan.</li>
                 </ul>
 
-                <h3>Refleksi Guru & Peserta Didik</h3>
-                <table>
-                    <tr>
-                        <th style="width:50%;">Refleksi Peserta Didik</th>
-                        <th style="width:50%;">Refleksi Guru</th>
-                    </tr>
-                    <tr>
-                        <td>
-                            <ol>
-                                <li>Konsep apa dari <strong>${escapeHtml(d.topik)}</strong> yang paling kalian pahami hari ini?</li>
-                                <li>Bagian mana yang masih membutuhkan pendalaman lebih lanjut?</li>
-                            </ol>
-                        </td>
-                        <td>
-                            <ol>
-                                <li>Apakah sintaks ${escapeHtml(d.model)} terlaksana optimal sesuai alokasi waktu?</li>
-                                <li>Bagaimana tingkat partisipasi aktif seluruh peserta didik dalam kelompok?</li>
-                            </ol>
-                        </td>
-                    </tr>
-                </table>
-
-                ${renderBlokTandaTangan(d)}
+                ${renderBlokPengesahan(d)}
             `;
 
             // 2. LKPD SISWA
+            const rumpun = d.cpData.rumpun;
+            const colHeaders = rumpun === 'sosial'
+                ? ['Sub-Materi & Fakta Sosial', 'Pemetaan Faktor Sebab-Akibat', 'Studi Kasus & Argumentasi Solusi']
+                : rumpun === 'bahasa'
+                ? ['Sub-Materi & Telaah Struktur/Kaidah', 'Interpretasi Makna / Teknik', 'Rancangan Produksi Karya / Unjuk Kerja']
+                : ['Sub-Materi & Rumusan Hipotesis', 'Variabel Percobaan / Langkah Algoritma', 'Pengolahan Data & Pembuktian Ilmiah'];
+
             const lkpdRows = (ai.aktivitasLkpd || []).map((a, idx) => `
                 <tr>
                     <td style="text-align:center;">${idx + 1}</td>
-                    <td><strong>${escapeHtml(a.tahap)}</strong><br><span style="font-size:8.5pt; color:#475569;">${escapeHtml(a.instruksi)}</span></td>
-                    <td style="height:48px;"></td>
+                    <td><strong>${escapeHtml(a.subMateri)}</strong><br><span style="font-size:8.5pt; color:#475569;">${escapeHtml(a.instruksi)}</span></td>
+                    <td style="height:54px;"></td>
                     <td></td>
                 </tr>
             `).join('');
@@ -1936,7 +2258,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
 
                 <table>
                     <tr>
-                        <th style="width:22%;">Materi Pokok / Topik</th>
+                        <th style="width:22%;">Materi Pokok</th>
                         <td colspan="3"><strong>${escapeHtml(d.topik)}</strong></td>
                     </tr>
                     <tr>
@@ -1956,38 +2278,38 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 </table>
 
                 <h2>A. TUJUAN PEMBELAJARAN</h2>
-                <p>${escapeHtml(d.tp)}</p>
+                <ol>${tpItems}</ol>
 
                 <h2>B. PETUNJUK PENGERJAAN</h2>
                 <ol>
-                    <li>Berdoalah sebelum memulai diskusi dan bagilah peran tugas secara adil di dalam kelompok.</li>
-                    <li>Cermati stimulus studi kasus di bawah ini, lalu eksplorasi konsep menggunakan buku sumber ${escapeHtml(d.mapel)}.</li>
-                    <li>Isilah tabel kerja dan jawablah pertanyaan analisis secara sistematis serta logis.</li>
+                    <li>Mulailah kegiatan dengan berdoa dan membagi peran tugas di dalam kelompok secara adil.</li>
+                    <li>Cermati wacana stimulus di bawah ini, lalu eksplorasi konsep menggunakan buku sumber ${escapeHtml(d.mapel)}.</li>
+                    <li>Lengkapi tabel kerja dan jawablah pertanyaan analisis secara sistematis.</li>
                 </ol>
 
                 <h2>C. STIMULUS & STUDI KASUS KONTEKSTUAL</h2>
                 <div style="background:#f8fafc; border:1px solid #cbd5e1; border-left:4px solid #4f46e5; padding:12px; border-radius:6px; margin-bottom:12px;">
-                    <p style="margin-bottom:4px;"><strong>Studi Kasus: ${escapeHtml(d.topik)}</strong></p>
+                    <p style="margin-bottom:4px;"><strong>${konteks.stimulusJudul}</strong></p>
                     <p style="margin-bottom:0;">${escapeHtml(ai.stimulusLkpd)}</p>
                 </div>
 
-                <h2>D. LANGKAH AKTIVITAS & TABEL KERJA SISWA</h2>
+                <h2>D. TABEL PENYELIDIKAN & ANALISIS SUB-MATERI</h2>
                 <table>
                     <thead>
                         <tr>
-                            <th style="width:7%; text-align:center;">No</th>
-                            <th style="width:33%;">Tahapan Aktivitas</th>
-                            <th style="width:30%;">Temuan Data / Fakta</th>
-                            <th style="width:30%;">Analisis Konsep & Solusi</th>
+                            <th style="width:6%; text-align:center;">No</th>
+                            <th style="width:32%;">${colHeaders[0]}</th>
+                            <th style="width:31%;">${colHeaders[1]}</th>
+                            <th style="width:31%;">${colHeaders[2]}</th>
                         </tr>
                     </thead>
                     <tbody>${lkpdRows}</tbody>
                 </table>
 
-                <h2>E. PERTANYAAN ANALISIS & KESIMPULAN</h2>
+                <h2>E. PERTANYAAN ANALISIS (HOTS) & KESIMPULAN</h2>
                 <ol>${lkpdQs}</ol>
 
-                <h2>F. RUBRIK PENILAIAN LKPD</h2>
+                <h2>F. RUBRIK PENILAIAN KINERJA LKPD</h2>
                 <table>
                     <thead>
                         <tr>
@@ -1997,16 +2319,16 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td>Kelengkapan dan ketepatan isi tabel eksplorasi konsep</td><td style="text-align:center;">35</td><td></td></tr>
-                        <tr><td>Ketajaman analisis jawaban pada pertanyaan diskusi (HOTS)</td><td style="text-align:center;">40</td><td></td></tr>
-                        <tr><td>Kerja sama kelompok (Bergotong Royong) dan kualitas presentasi</td><td style="text-align:center;">25</td><td></td></tr>
+                        <tr><td>Ketepatan pengisian tabel penyelidikan/telaah seluruh sub-materi</td><td style="text-align:center;">35</td><td></td></tr>
+                        <tr><td>Ketajaman analisis jawaban pada pertanyaan diskusi (C4–C5)</td><td style="text-align:center;">40</td><td></td></tr>
+                        <tr><td>Kolaborasi kelompok (Bergotong Royong) dan kejelasan presentasi</td><td style="text-align:center;">25</td><td></td></tr>
                         <tr><th style="text-align:right;">TOTAL NILAI LKPD</th><th style="text-align:center;">100</th><th></th></tr>
                     </tbody>
                 </table>
             `;
 
             // 3. MEDIA AJAR
-            const slidesHtml = (ai.slides || []).slice(0, 8).map((s, idx) => `
+            const slidesHtml = (ai.slides || []).slice(0, 9).map((s, idx) => `
                 <div class="slide-card" style="border:1px solid #cbd5e1; border-radius:8px; padding:10px 12px; margin-bottom:10px; background:#ffffff;">
                     <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #e2e8f0; padding-bottom:5px; margin-bottom:6px;">
                         <span style="background:#4f46e5; color:#fff; font-weight:700; font-size:8.5pt; padding:2px 8px; border-radius:4px;">SLIDE ${idx + 1}</span>
@@ -2015,7 +2337,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                     <table style="margin:0; border:none;">
                         <tr>
                             <td style="width:54%; border:none; padding:2px 8px 2px 0;">
-                                <strong>Poin Materi Inti di Slide:</strong>
+                                <strong>Poin Tampilan Slide:</strong>
                                 <ul style="margin-bottom:0;">
                                     ${(s.poin || []).map(pt => `<li>${escapeHtml(pt)}</li>`).join('')}
                                 </ul>
@@ -2029,7 +2351,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 </div>
             `).join('');
 
-            const ib = ai.iceBreaking || { judul: `Tebak Konsep ${d.topik}`, durasi: '5 Menit', langkah: ['Guru memberikan teka-teki cepat terkait konsep inti.', 'Siswa menjawab secara bergantian dalam kelompok.'] };
+            const ib = ai.iceBreaking || { judul: `Tebak Konsep ${d.parsedTopic.judulUtama}`, langkah: ['Guru membacakan pernyataan cepat.', 'Siswa menjawab secara bergantian dalam kelompok.'] };
 
             docsStore.media = `
                 ${renderKopSekolah(d)}
@@ -2042,8 +2364,8 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 <h2>B. KARTU KHUSUS ICE BREAKING PEMBELAJARAN</h2>
                 <div class="slide-card" style="border:1.5px solid #10b981; border-radius:8px; padding:12px 14px; background:#ecfdf5;">
                     <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #a7f3d0; padding-bottom:6px; margin-bottom:8px;">
-                        <span style="background:#059669; color:#fff; font-weight:700; font-size:8.5pt; padding:2px 10px; border-radius:4px;">ICE BREAKING INTERAKTIF</span>
-                        <strong style="font-size:10.5pt; color:#064e3b;">"${escapeHtml(ib.judul)}" (${escapeHtml(ib.durasi || '5 Menit')})</strong>
+                        <span style="background:#059669; color:#fff; font-weight:700; font-size:8.5pt; padding:2px 10px; border-radius:4px;">ICE BREAKING INTERAKTIF (5 MENIT)</span>
+                        <strong style="font-size:10.5pt; color:#064e3b;">"${escapeHtml(ib.judul)}"</strong>
                     </div>
                     <ol style="margin-bottom:0;">
                         ${(ib.langkah || []).map(l => `<li>${escapeHtml(l)}</li>`).join('')}
@@ -2066,17 +2388,16 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 kisiRows += `
                     <tr>
                         <td style="text-align:center;">${no}</td>
-                        <td>${escapeHtml(d.tp)}</td>
-                        <td>${escapeHtml(d.topik)}</td>
+                        <td>${escapeHtml(item.subMateri || d.topik)}</td>
                         <td>${escapeHtml(item.indikator)}</td>
-                        <td style="text-align:center;">${escapeHtml(item.level || 'MOTS (C3)')}</td>
+                        <td style="text-align:center;"><strong>${escapeHtml(item.level || 'C3 - Penerapan')}</strong></td>
                         <td style="text-align:center;">PG (${no})</td>
                     </tr>
                 `;
                 const opts = (item.opsi || []).slice(0, 5);
                 pgHtml += `
                     <div style="margin-bottom:12px;">
-                        <p style="margin-bottom:4px;"><strong>${no}.</strong> ${escapeHtml(item.pertanyaan)}</p>
+                        <p style="margin-bottom:4px;"><strong>${no}.</strong> <span style="font-size:8.5pt; color:#4338ca; font-weight:700;">[${escapeHtml(item.level || 'C3')}]</span> ${escapeHtml(item.pertanyaan)}</p>
                         <div style="margin-left:18px;">
                             ${opts.map((optText, oIdx) => `<div>${letters[oIdx]}. ${escapeHtml(optText.replace(/^[A-E]\.\s*/i, ''))}</div>`).join('')}
                         </div>
@@ -2086,7 +2407,7 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                     <tr>
                         <td style="text-align:center;">${no}</td>
                         <td style="text-align:center;">PG</td>
-                        <td><strong>Kunci: ${escapeHtml(item.kunci)}</strong> — ${escapeHtml(item.pembahasan)}</td>
+                        <td><strong>Kunci: ${escapeHtml(item.kunci)}</strong> &mdash; ${escapeHtml(item.pembahasan)}</td>
                         <td style="text-align:center;">1</td>
                     </tr>
                 `;
@@ -2097,46 +2418,44 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 kisiRows += `
                     <tr>
                         <td style="text-align:center;">${no}</td>
-                        <td>${escapeHtml(d.tp)}</td>
-                        <td>${escapeHtml(d.topik)}</td>
+                        <td>${escapeHtml(item.subMateri || d.topik)}</td>
                         <td>${escapeHtml(item.indikator)}</td>
-                        <td style="text-align:center;">${escapeHtml(item.level || 'HOTS (C4)')}</td>
+                        <td style="text-align:center;"><strong>${escapeHtml(item.level || 'C4 - Analisis')}</strong></td>
                         <td style="text-align:center;">Uraian (${no})</td>
                     </tr>
                 `;
                 uraianHtml += `
                     <div style="margin-bottom:12px;">
-                        <p style="margin-bottom:4px;"><strong>${no}.</strong> ${escapeHtml(item.pertanyaan)}</p>
+                        <p style="margin-bottom:4px;"><strong>${no}.</strong> <span style="font-size:8.5pt; color:#059669; font-weight:700;">[${escapeHtml(item.level || 'C4')}]</span> ${escapeHtml(item.pertanyaan)}</p>
                     </div>
                 `;
                 kunciRows += `
                     <tr>
                         <td style="text-align:center;">${no}</td>
                         <td style="text-align:center;">Uraian</td>
-                        <td><strong>Pedoman Jawaban & Pembahasan:</strong><br>${escapeHtml(item.pedomanJawaban)}</td>
-                        <td style="text-align:center;">5</td>
+                        <td><strong>Rubrik Penskoran Bertingkat (Skor 1–4):</strong><br>${escapeHtml(item.rubrikSkor)}</td>
+                        <td style="text-align:center;">4</td>
                     </tr>
                 `;
             });
 
             const totalSoal = pgList.length + urList.length;
-            const totalSkor = (pgList.length * 1) + (urList.length * 5);
+            const totalSkor = (pgList.length * 1) + (urList.length * 4);
 
             docsStore.soal = `
                 ${renderKopSekolah(d)}
-                <h1>KISI-KISI, NASKAH SOAL & PEDOMAN PENSKORAN</h1>
+                <h1>KISI-KISI, NASKAH SOAL & RUBRIK PENSKORAN</h1>
                 <div class="doc-subtitle">${escapeHtml(d.mapel.toUpperCase())} &bull; ${escapeHtml(d.fase.toUpperCase())} &bull; SEMESTER ${escapeHtml(d.semester.toUpperCase())}</div>
 
-                <h2>A. KISI-KISI PENULISAN SOAL ASESMEN</h2>
+                <h2>A. KISI-KISI PENULISAN SOAL BERTINGKAT (C2 – C5)</h2>
                 <table>
                     <thead>
                         <tr>
                             <th style="width:5%; text-align:center;">No</th>
-                            <th style="width:24%;">Tujuan Pembelajaran</th>
-                            <th style="width:17%;">Materi</th>
-                            <th style="width:31%;">Indikator Soal</th>
-                            <th style="width:11%; text-align:center;">Level Kognitif</th>
-                            <th style="width:12%; text-align:center;">Bentuk & No.</th>
+                            <th style="width:22%;">Sub-Materi</th>
+                            <th style="width:45%;">Indikator Soal</th>
+                            <th style="width:15%; text-align:center;">Level Kognitif</th>
+                            <th style="width:13%; text-align:center;">Bentuk &amp; No.</th>
                         </tr>
                     </thead>
                     <tbody>${kisiRows}</tbody>
@@ -2144,22 +2463,22 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
 
                 <h2>B. NASKAH SOAL EVALUASI (${totalSoal} BUTIR SOAL)</h2>
                 <div style="background:#f8fafc; border:1px solid #cbd5e1; padding:10px; border-radius:6px; margin-bottom:12px;">
-                    <strong>Petunjuk Umum:</strong> Tulislah Nama Lengkap, Kelas, dan Nomor Absen pada lembar jawaban. Bacalah setiap soal dengan teliti sebelum menjawab.
+                    <strong>Petunjuk Pengerjaan:</strong> Tulislah Nama Lengkap, Kelas, dan Nomor Absen pada lembar jawaban. Bacalah setiap stimulus dan pertanyaan dengan cermat sebelum menjawab.
                 </div>
 
                 <h3>I. Soal Pilihan Ganda (Opsi A–E)</h3>
                 ${pgHtml}
 
-                <h3>II. Soal Uraian (HOTS)</h3>
+                <h3>II. Soal Uraian (HOTS C4–C5)</h3>
                 ${uraianHtml}
 
-                <h2>C. KUNCI JAWABAN & PEDOMAN PENSKORAN</h2>
+                <h2>C. KUNCI JAWABAN, PEMBAHASAN & RUBRIK PENSKORAN BERTINGKAT</h2>
                 <table>
                     <thead>
                         <tr>
                             <th style="width:7%; text-align:center;">No</th>
                             <th style="width:12%; text-align:center;">Bentuk</th>
-                            <th>Kunci Jawaban, Pembahasan & Kriteria Penskoran</th>
+                            <th>Kunci Jawaban, Pembahasan Singkat &amp; Rubrik Skor (1–4)</th>
                             <th style="width:12%; text-align:center;">Skor Maks</th>
                         </tr>
                     </thead>
@@ -2179,23 +2498,24 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
             `;
         }
 
+        // ==================== MAIN GENERATE HANDLER ====================
         async function generatePerangkat() {
             const d = getFormData();
             if (!d.topik) {
-                showToast('Harap isi Materi Pokok / Topik Pembelajaran terlebih dahulu.', 'error');
+                showToast('Harap isi Materi Pokok & Sub-Materi terlebih dahulu.', 'error');
                 return;
             }
             if (isEditMode) toggleEditMode();
 
-            // Jika API Key kosong, langsung jalankan Mode Cerdas Lokal
+            // Jika API Key kosong, jalankan Mesin Cerdas Lokal (Rule-Based Pedagogical Engine)
             if (!geminiApiKey) {
                 buildAllLocalTemplates();
                 renderCurrentTab();
-                showToast('Perangkat ajar lengkap berhasil disusun (Mode Cerdas Lokal)!');
+                showToast(`Perangkat ajar disusun (${d.parsedTopic.subTopik.length} sub-materi terdeteksi)!`);
                 return;
             }
 
-            // Jika API Key tersedia, gunakan endpoint Gemini 3.5 Flash Lite / Flash
+            // Jika API Key aktif, gunakan gemini-3.5-flash-lite (fallback ke gemini-3.5-flash)
             const banner = document.getElementById('loadingBanner');
             const btn = document.getElementById('btnGenerate');
             banner.classList.remove('hidden');
@@ -2206,10 +2526,10 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 const { data: aiJson, modelUsed } = await callGeminiStructuredJSON(d);
                 renderDocsFromAIJson(d, aiJson);
                 renderCurrentTab();
-                showToast(`Perangkat ajar lengkap berhasil disusun dengan ${modelUsed}!`);
+                showToast(`Perangkat ajar berhasil disusun dengan ${modelUsed}!`);
             } catch (err) {
                 console.error('Gemini API Fallback:', err);
-                showToast(`Kendala API (${err.message}). Otomatis beralih ke Mode Cerdas Lokal.`, 'info');
+                showToast(`Kendala API (${err.message}). Beralih ke Mesin Cerdas Lokal.`, 'info');
                 buildAllLocalTemplates();
                 renderCurrentTab();
             } finally {
@@ -2237,10 +2557,10 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 label.textContent = 'Selesai Edit';
                 btn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-600 text-white border border-emerald-700 shadow-sm transition';
                 canvas.focus();
-                showToast('Mode Edit Aktif: Klik teks atau tabel di kertas untuk menyunting.', 'info');
+                showToast('Mode Edit Aktif: Klik teks atau tabel di kertas A4 untuk menyunting.', 'info');
             } else {
                 docsStore[currentTab] = canvas.innerHTML;
-                label.textContent = 'Edit Langsung';
+                label.textContent = 'Mode Edit Langsung';
                 btn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition';
                 showToast('Perubahan dokumen berhasil disimpan!');
             }
@@ -2258,11 +2578,11 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
                 modul: 'Modul_Ajar_RPP',
                 lkpd: 'LKPD_Siswa',
                 media: 'Media_Ajar',
-                soal: 'Soal_Kisi_Kisi',
+                soal: 'Kisi_Kisi_Soal',
                 semua: 'Paket_Lengkap_Perangkat_Ajar'
             };
 
-            const safeTopik = d.topik.replace(/[^a-zA-Z0-9]/g, '_').substring(0, 35);
+            const safeTopik = d.parsedTopic.judulUtama.replace(/[^a-zA-Z0-9]/g, '_').substring(0, 35);
             const filename = `${labelMap[currentTab]}_${safeTopik}_SMAN1Cidahu.doc`;
 
             const wordContent = `
@@ -2407,18 +2727,20 @@ Kembalikan HANYA objek JSON valid dengan struktur persis berikut:
 
             document.getElementById('inpSekolah').value = item.meta.sekolah || 'SMA Negeri 1 Cidahu';
             document.getElementById('inpKepsek').value = item.meta.kepsek || 'Encun Sunardi, S.Pd.';
-            document.getElementById('inpNipKepsek').value = item.meta.nipKepsek || '197909212009021001';
+            document.getElementById('inpNipKepsek').value = item.meta.nipKepsek || 'NIP. 197909212009021001';
             document.getElementById('inpGuru').value = item.meta.guru || 'Guru Mata Pelajaran, S.Pd.';
             document.getElementById('inpNip').value = item.meta.nip || '-';
             document.getElementById('inpTahun').value = item.meta.tahun || '2026/2027';
             document.getElementById('inpSemester').value = item.meta.semester || 'Ganjil';
-            document.getElementById('inpFase').value = item.meta.fase || 'Fase E - Kelas X';
-            document.getElementById('inpWaktu').value = item.meta.waktu || '2 JP (2 x 45 Menit)';
-            document.getElementById('inpMapel').value = item.meta.mapel || '';
+            document.getElementById('inpFase').value = item.meta.fase || 'Fase E (Kelas X)';
+            document.getElementById('inpWaktu').value = item.meta.waktu || '2 x 45 Menit (1 Pertemuan)';
+            document.getElementById('inpMapel').value = item.meta.mapel || 'Fisika';
             document.getElementById('inpModel').value = item.meta.model || 'Problem Based Learning (PBL)';
             document.getElementById('inpTopik').value = item.meta.topik || '';
-            document.getElementById('inpTp').value = item.meta.tp || '';
+            document.getElementById('chkKonteksLokal').checked = item.meta.useKonteksLokal !== false;
 
+            updateRumpunBadge();
+            if (item.meta.parsedTopic) renderSubMateriChips(item.meta.parsedTopic);
             docsStore = { ...item.docs };
             renderCurrentTab();
             closeModal('historyModal');
